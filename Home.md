@@ -94,6 +94,11 @@ This is all there is to do.
   - [confirmed](https://laravel.com/docs/validation#rule-confirmed)
   - [date](https://laravel.com/docs/validation#rule-date)
   - [date_equals:date](https://laravel.com/docs/validation#rule-date-equals)
+  - [date_format:format](https://laravel.com/docs/validation#rule-date-format)
+  - [different:field](https://laravel.com/docs/validation#rule-different)
+  - [digits:value](https://laravel.com/docs/validation#rule-digits)
+  - [digits_between:min,max](https://laravel.com/docs/validation#rule-digits-between)
+  - [dimensions](https://laravel.com/docs/validation#rule-dimensions)
 
 - [Ranking]()
   - [Creating a Form]()
