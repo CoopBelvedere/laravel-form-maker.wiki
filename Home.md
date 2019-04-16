@@ -13,7 +13,7 @@ This is all there is to do.
 ## Contents
 
 - [Form]()
-  - [Add Simple Input]()
+  - [Add Input]()
   - [Add Select Input]()
   - [Add Input After]()
   - [Add Input Before]()
@@ -78,7 +78,22 @@ This is all there is to do.
   - [Value]()
 
 - [Rules]()
-  - [Creating a Form]()
+  - [accepted](https://laravel.com/docs/validation#rule-accepted)
+  - [active_url](https://laravel.com/docs/validation#rule-active-url)
+  - [after:date](https://laravel.com/docs/validation#rule-after)
+  - [after_or_equal:date](https://laravel.com/docs/validation#rule-after-or-equal)
+  - [alpha](https://laravel.com/docs/validation#rule-alpha)
+  - [alpha_dash](https://laravel.com/docs/validation#rule-alpha-dash)
+  - [alpha_num](https://laravel.com/docs/validation#rule-alpha-num)
+  - [array](https://laravel.com/docs/validation#rule-array)
+  - [bail](https://laravel.com/docs/validation#rule-bail)
+  - [before:date](https://laravel.com/docs/validation#rule-before)
+  - [before_or_equal:date](https://laravel.com/docs/validation#rule-before-or-equal)
+  - [between:min,max](https://laravel.com/docs/validation#rule-between)
+  - [boolean](https://laravel.com/docs/validation#rule-boolean)
+  - [confirmed](https://laravel.com/docs/validation#rule-confirmed)
+  - [date](https://laravel.com/docs/validation#rule-date)
+  - [date_equals:date](https://laravel.com/docs/validation#rule-date-equals)
 
 - [Ranking]()
   - [Creating a Form]()
