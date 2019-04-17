@@ -13,7 +13,7 @@ This is all there is to do.
 ## Contents
 
 - [Example]()
-  - [Create a form]()
+  - [Create a Form]()
   - [Add Input]()
   - [Add Select Input]()
   - [Add Input After]()
