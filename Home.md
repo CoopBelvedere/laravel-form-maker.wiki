@@ -1,6 +1,6 @@
 ## Installation
 
-Requires php >=7.2.0 and laravel 5.5+
+Requires php >=7.2.0 and laravel 5.7+
 
 ```
 composer require coopbelvedere/laravel-form-maker
@@ -12,7 +12,8 @@ This is all there is to do.
 
 ## Contents
 
-- [Form]()
+- [Example]()
+  - [Create a form]()
   - [Add Input]()
   - [Add Select Input]()
   - [Add Input After]()
@@ -23,7 +24,7 @@ This is all there is to do.
   - [Set Input]()
   - [Disabled Inputs]()
   - [Enabled Inputs]()
-  - [Form Rules]()
+  - [Get Form Rules]()
 
 - [Inputs]()
   - [Checkbox]()
