@@ -3,9 +3,9 @@
 Requires php >=7.2.0 and laravel 5.5+
 
 ```
-composer require chess/laravel-form-maker
+composer require coopbelvedere/laravel-form-maker
 
-php artisan vendor:publish --provider="Chess\FormMaker\FormMakerServiceProvider"
+php artisan vendor:publish --provider="Belvedere\FormMaker\FormMakerServiceProvider"
 ```
 
 This is all there is to do.
