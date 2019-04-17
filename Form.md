@@ -6,13 +6,17 @@
 ```
 $form = new \Belvedere\FormMaker\Models\Form\Form();
 
-$form->fill(['title' => 'Test', 'description' => 'Optional description'])
+$form->fill(['name' => 'Test', 'description' => 'Optional description'])
     ->withHtmlAttributes(['charset' => 'utf8', 'role' => 'form'])
     ->save();
 ```
-`title` (string|required): 
+`name` (string|required): The name of the created form.
 
-`description` (string|optional):
+`description` (string|optional): Optional description
 
-**HTML Attributes Available** 
-
+**HTML Attributes Available**
+* [Global Attributes]()
+* [Charset]()
+* [Enctype]()
+* [Novalidate]()
+* [Target]()
