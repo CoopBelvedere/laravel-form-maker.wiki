@@ -24,10 +24,11 @@ $form->fill(['name' => 'Test', 'description' => 'Optional description'])
 <form method="post" action="/post_route" accept-charset="utf8" role="role">
 </form>
 ```
+_You are free to implement the view the way you like. The snippet above is just an example._
 
 ## Add Input
 
-Add an input of type text to the form with the name of _input_name_. The input accept only a text of maximum 10 characters and this validation happens in the front end and in the back end.
+Add an input of type text to the form with the name of _input_name_. The input accept only a text of maximum 10 characters and is required. The rules are validated in the front end and in the back end.
 
 ```php
 $form->add('text', 'input_name')
@@ -38,11 +39,13 @@ $form->add('text', 'input_name')
 **In HTML**
 
 ```html
-<input type="text" name="input_name" maxlength="10" required="required"></input>
+<input type="text" name="input_name" maxlength="10" required="required">
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 ## Add Select Input
+
+Add an input of type select to the form with the name of _select_test_. The select list has 3 options and his required. The rules are validated in the front end and in the back end.
 
 ```php
 $form->add('select', 'select_test')
@@ -63,5 +66,51 @@ $form->add('select', 'select_test')
     <option value="dog" title="Dog">Dog</option>
     <option value="bird" title="Bird">Bird</option>
 </select>
+```
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Add Input After
+
+Add a new input after another one specified by it's _name_ attribute.
+
+```php
+$form->addAfter('second_input', 'text', 'new_input')->save();
+```
+**In HTML**
+
+```html
+<!-- Before -->
+<input type="text" name="first_input">
+<input type="text" name="second_input">
+<input type="text" name="third_input">
+
+<!-- After -->
+<input type="text" name="first_input">
+<input type="text" name="second_input">
+<input type="text" name="new_input"> <!-- The new input is inserted after the second one. -->
+<input type="text" name="third_input">
+```
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Add Input At Rank
+
+Add a new input at a specific rank in the inputs list.
+
+```php
+$form->addAtRank(2, 'text', 'add_at_rank')->save();
+```
+**In HTML**
+
+```html
+<!-- Before -->
+<input type="text" name="first_input">
+<input type="text" name="second_input">
+<input type="text" name="third_input">
+
+<!-- After -->
+<input type="text" name="first_input">
+<input type="text" name="add_at_rank"> <!-- The new input is inserted at the second position in the list. -->
+<input type="text" name="second_input">
+<input type="text" name="third_input">
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
