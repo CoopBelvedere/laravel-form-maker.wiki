@@ -9,7 +9,6 @@ Create a new form named _test_ with and save it in the database.
 $form = new \Belvedere\FormMaker\Models\Form\Form();
 
 $form->fill(['name' => $name, 'description' => $description])
-    ->withHtmlAttributes(['charset' => 'utf8', 'role' => 'form'])
     ->method('post')
     ->action('/post_route')
     ->save();
@@ -21,7 +20,7 @@ $form->fill(['name' => $name, 'description' => $description])
 **In HTML**
 
 ```html
-<form method="post" action="/post_route" accept-charset="utf8" role="role">
+<form method="post" action="/post_route">
 </form>
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
@@ -31,17 +30,21 @@ _You are free to implement the view the way you like. The snippet above is just 
 Add an input of type text to the form with the name of _input_name_. The input accept only a text of maximum 10 characters and is required. The rules are validated in the front end and in the back end.
 
 ```php
-$form->add('text', $name)
-    ->withHtmlAttributes(['required' => 'required', 'maxlength' => 10])
-    ->withRules(['required' => 'required', 'max' => 10])
-    ->save();
-```
-`name` (string|optional): The name of the new input. A random name is associated if empty.
+@param string $type
+@param string|null $name
+@return Input
 
-**In HTML**
+public function add(string $type, ?string $name = null): Input
+```
+
+**Example**
+
+```php
+$form->add('text', 'new_input')->save();
+```
 
 ```html
-<input type="text" name="$name" maxlength="10" required="required">
+<input type="text" name="new_input">
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
 
