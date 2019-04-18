@@ -97,7 +97,7 @@ _You are free to implement the view the way you like. The snippet above is just 
 Add a new input at a specific rank in the inputs list.
 
 ```php
-$form->addAtRank(2, 'text', 'add_at_rank')->save();
+$form->addAtRank(2, 'text', 'new_input')->save();
 ```
 **In HTML**
 
@@ -109,7 +109,30 @@ $form->addAtRank(2, 'text', 'add_at_rank')->save();
 
 <!-- After -->
 <input type="text" name="first_input">
-<input type="text" name="add_at_rank"> <!-- Inserted here. -->
+<input type="text" name="new_input"> <!-- Inserted here. -->
+<input type="text" name="second_input">
+<input type="text" name="third_input">
+```
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Add Input Before
+
+Add a new input before another one specified by it's _name_ attribute.
+
+```php
+$form->addBefore('second_input', 'text', 'new_input')->save();
+```
+**In HTML**
+
+```html
+<!-- Before -->
+<input type="text" name="first_input">
+<input type="text" name="second_input">
+<input type="text" name="third_input">
+
+<!-- After -->
+<input type="text" name="first_input">
+<input type="text" name="new_input"> <!-- Inserted here. -->
 <input type="text" name="second_input">
 <input type="text" name="third_input">
 ```
