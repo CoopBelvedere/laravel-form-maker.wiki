@@ -87,7 +87,7 @@ $form->addAfter('second_input', 'text', 'new_input')->save();
 <!-- After -->
 <input type="text" name="first_input">
 <input type="text" name="second_input">
-<input type="text" name="new_input"> <!-- The new input is inserted after the second one. -->
+<input type="text" name="new_input"> <!-- Inserted here. -->
 <input type="text" name="third_input">
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
@@ -109,7 +109,7 @@ $form->addAtRank(2, 'text', 'add_at_rank')->save();
 
 <!-- After -->
 <input type="text" name="first_input">
-<input type="text" name="add_at_rank"> <!-- The new input is inserted at the second position in the list. -->
+<input type="text" name="add_at_rank"> <!-- Inserted here. -->
 <input type="text" name="second_input">
 <input type="text" name="third_input">
 ```
