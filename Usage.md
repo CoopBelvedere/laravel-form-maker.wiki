@@ -1,5 +1,5 @@
 ## Shortcuts
-[Create a Form]() - [Add Input]()
+[Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) - [Add Select Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-select-input) - [Add Input After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-after) - [Add Input At Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-at-rank) - [Add Input Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-before)
 
 ## Create a Form
 
