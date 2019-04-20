@@ -165,19 +165,10 @@ public function addAfter(string $afterInputName, string $type, ?string $name = n
 Add a new input at a specific rank in the inputs list.
 
 ```php
-@param int $rank
-@param string $type
-@param string|null $name
-@return Input
-
-public function addAtRank(int $rank, string $type, ?string $name = null): Input
-```
-
-**Example**
-
-```php
 $form->addAtRank(2, 'text', 'new_input')->save();
 ```
+
+**In HTML**
 
 ```html
 <!-- Before -->
@@ -193,25 +184,31 @@ $form->addAtRank(2, 'text', 'new_input')->save();
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
 
-## Add Input Before
-
-Add a new input before another one specified by it's _name_ attribute. Return the new input model.
+**API**
 
 ```php
-@param string $beforeInputName
-@param string $type
-@param string|null $name
-@return Input
-
-public function addBefore(string $beforeInputName, string $type, ?string $name = null): Input
+/**
+ * Add an input at a specific rank in the ranking.
+ *
+ * @param int $rank
+ * @param string $type
+ * @param string|null $name
+ * @return Input
+ * @throws \Exception
+ */
+public function addAtRank(int $rank, string $type, ?string $name = null): Input
 ```
 
-**Example**
+## Add Input Before
+
+Add a new input before another one specified by it's _name_ attribute.
 
 ```php
 $form->addBefore('second_input', 'text', 'new_input')->save();
 ```
 
+**In HTML**
+
 ```html
 <!-- Before -->
 <input type="text" name="first_input">
@@ -225,3 +222,18 @@ $form->addBefore('second_input', 'text', 'new_input')->save();
 <input type="text" name="third_input">
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+**API**
+
+```php
+/**
+ * Add an input before an other input.
+ *
+ * @param string $beforeInputName
+ * @param string $type
+ * @param string|null $name
+ * @return Input
+ * @throws \Exception
+ */
+public function addBefore(string $beforeInputName, string $type, ?string $name = null): Input
+```
