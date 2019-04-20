@@ -3,7 +3,7 @@
 
 ## Create a Form
 
-Create a new form named _test_ with and save it in the database.
+Create a new form and save it in the database.
 
 ```php
 $form = new \Belvedere\FormMaker\Models\Form\Form();
@@ -23,7 +23,27 @@ $form->fill(['name' => $name, 'description' => $description])
 <form method="post" action="/post_route">
 </form>
 ```
-_You are free to implement the view the way you like. The snippet above is just an example._
+**API**
+
+```php
+namespace Belvedere\FormMaker\Models\Form;
+
+/**
+ * Specifies the form http method.
+ *
+ * @param string $method
+ * @return Form
+ */
+public function method(string $method): Form
+
+/**
+ * Specifies the form url action.
+ *
+ * @param string $action
+ * @return Form
+ */
+public function action(string $action): Form
+```
 
 ## Add Input
 
