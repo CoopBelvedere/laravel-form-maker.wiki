@@ -12,7 +12,7 @@ This is all there is to do.
 
 ## Contents
 
-- [Example]()
+- [Usage]()
   - [Create a Form]()
   - [Add Input]()
   - [Add Select Input]()
