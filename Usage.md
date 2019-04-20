@@ -23,11 +23,11 @@ $form->fill(['name' => $name, 'description' => $description])
 <form method="post" action="/post_route">
 </form>
 ```
+_You are free to implement the view the way you like. The snippet above is just an example._
+
 **API**
 
 ```php
-namespace Belvedere\FormMaker\Models\Form;
-
 /**
  * Specifies the form http method.
  *
@@ -47,35 +47,39 @@ public function action(string $action): Form
 
 ## Add Input
 
-Add an input of type text to the form with the name of _input_name_. The input accept only a text of maximum 10 characters and is required. The rules are validated in the front end and in the back end.
-
-```php
-@param string $type
-@param string|null $name
-@return Input
-
-public function add(string $type, ?string $name = null): Input
-```
-
-**Example**
+Add an input of type _text_ to the form with the name of _new_input_.
 
 ```php
 $form->add('text', 'new_input')->save();
 ```
+
+**In HTML**
 
 ```html
 <input type="text" name="new_input">
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
 
-## Add Select Input
-
-Add an input of type select to the form with the name of _select_test_. The select list has 3 options and his required. The rules are validated in the front end and in the back end.
+**API**
 
 ```php
-$form->add('select', $name)
-    ->withHtmlAttributes(['required' => 'required', 'title' => 'What is your favourite animal?'])
-    ->withRules(['required' => 'required'])
+/**
+ * Add an input to the parent model.
+ *
+ * @param string $type
+ * @param string|null $name
+ * @return Input
+ * @throws \Exception
+ */
+public function add(string $type, ?string $name = null): Input
+```
+
+## Add Select Input
+
+Add an input of type select to the form with the name of _new_input_. The select list has 3 options.
+
+```php
+$form->add('select', 'new_input')
     ->withOptions(
         ['title' => 'Cat', 'value' => 'cat'],
         ['title' => 'Dog', 'value' => 'dog'],
@@ -83,18 +87,40 @@ $form->add('select', $name)
     )
     ->save();
 ```
-`name` (string|optional): The name of the new input. A random name is associated if empty.
 
 **In HTML**
 
 ```html
-<select name="$name" title="What is your favourite animal?" required>
+<select name="new_input">
     <option value="cat" title="Cat">Cat</option>
     <option value="dog" title="Dog">Dog</option>
     <option value="bird" title="Bird">Bird</option>
 </select>
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+**API**
+
+```php
+/**
+ * Add an input to the parent model.
+ *
+ * @param string $type
+ * @param string|null $name
+ * @return Input
+ * @throws \Exception
+ */
+public function add(string $type, ?string $name = null): Input
+
+/**
+ * Add options for the select input.
+ *
+ * @param array ...$options
+ * @return Select
+ * @throws \Exception
+ */
+public function withOptions(array ...$options): Select
+```
 
 ## Add Input After
 
@@ -118,6 +144,21 @@ $form->addAfter('second_input', 'text', 'new_input')->save();
 <input type="text" name="third_input">
 ```
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+**API**
+
+```php
+/**
+ * Add an input after an other input.
+ *
+ * @param string $afterInputName
+ * @param string $type
+ * @param string|null $name
+ * @return Input
+ * @throws \Exception
+ */
+public function addAfter(string $afterInputName, string $type, ?string $name = null): Input
+```
 
 ## Add Input At Rank
 
