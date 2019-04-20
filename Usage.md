@@ -1,5 +1,5 @@
 ## Shortcuts
-[Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) - [Add Select Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-select-input) - [Add Input After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-after) - [Add Input At Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-at-rank) - [Add Input Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-before)
+[Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) - [Add Select Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-select-input) - [Add Input After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-after) - [Add Input at Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-at-rank) - [Add Input Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-before)
 
 ## Create a Form
 
@@ -160,7 +160,7 @@ _You are free to implement the view the way you like. The snippet above is just 
 public function addAfter(string $afterInputName, string $type, ?string $name = null): Input
 ```
 
-## Add Input At Rank
+## Add Input at Rank
 
 Add a new input at a specific rank in the inputs list.
 
