@@ -416,14 +416,14 @@ Easily add HTML attributes to a model. Both Form and Inputs have access to this 
 $form = new \Belvedere\FormMaker\Models\Form\Form();
 
 $form->fill(['name' => 'Test', 'description' => 'Optional description'])
-        ->withHtmlAttributes(['charset' => 'utf8', 'role' => 'form'])
-        ->method('post')
-        ->action('/post_route')
-        ->save();
+    ->withHtmlAttributes(['charset' => 'utf8', 'role' => 'form'])
+    ->method('post')
+    ->action('/post_route')
+    ->save();
 
 $form->add('text', 'new_input')
-        ->withHtmlAttributes(['required' => 'required', 'maxlength' => 10])
-        ->save();
+    ->withHtmlAttributes(['required' => 'required', 'maxlength' => 10])
+    ->save();
 ```
 
 **In HTML**
