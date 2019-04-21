@@ -447,3 +447,52 @@ _You are free to implement the view the way you like. The snippet above is just 
  */
 public function withHtmlAttributes(array $attributes): Model
 ```
+
+## Remove HTML Attributes
+
+Easily remove HTML attributes to a model. Both Form and Inputs have access to this method.
+For the next example, we will start with the form in [Add HTML Attributes]().
+
+```php
+
+$form->removeHtmlAttributes(['role'])->save();
+
+$form->getInput('new_input')->removeHtmlAttributes(['maxlength'])->save();
+
+```
+
+**In HTML**
+
+```html
+<!-- Attribute 'role' is removed. -->
+<form method="post" action="/post_route" accept-charset="utf8">
+    <!-- Attribute 'maxlength' is removed. -->
+    <input type="text" name="new_input" required="required">
+</form>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+**Alternative approach**
+
+Sometimes it's easier to use one function to cover both add and removal of attributes. Don't worry, Form Maker got you covered. Just pass null in parameter to the attribute you want to remove to achieve the same result.
+
+```php
+
+$form->withHtmlAttributes(['role' => null])->save();
+
+$form->getInput('new_input')->withHtmlAttributes(['maxlength' => null])->save();
+
+```
+
+**API**
+
+```php
+/**
+ * Mass removal of html attributes to a model.
+ *
+ * @param array $attributes
+ * @return Model
+ */
+public function removeHtmlAttributes(array $attributes): Model
+```
