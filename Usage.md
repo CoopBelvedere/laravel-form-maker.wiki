@@ -448,6 +448,8 @@ _You are free to implement the view the way you like. The snippet above is just 
 public function withHtmlAttributes(array $attributes): Model
 ```
 
+_A complete list of all the attributes available can be found [here]()._
+
 ## Remove HTML Attributes
 
 Easily remove HTML attributes to a model. Both Form and Inputs have access to this method.
