@@ -281,3 +281,73 @@ $form->inputs('text'); // all inputs of type text
  */
 public function inputs(string $type = ''): Collection
 ```
+
+## Disable All Inputs
+
+Disable all the inputs associated with the parent model.
+
+```php
+$form->disabled();
+```
+
+**In HTML**
+
+```html
+<!-- Before -->
+<input type="text" name="first_input">
+<input type="text" name="second_input">
+<input type="text" name="third_input">
+
+<!-- After -->
+<input type="text" name="first_input" disabled>
+<input type="text" name="second_input" disabled>
+<input type="text" name="third_input" disabled>
+```
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+**API**
+
+```php
+/**
+ * Disable all inputs.
+ *
+ * @return void
+ * @throws \Exception
+ */
+public function disabled(): void
+```
+
+## Enabled All Inputs
+
+Enabled all the inputs associated with the parent model.
+
+```php
+$form->enabled();
+```
+
+**In HTML**
+
+```html
+<!-- Before -->
+<input type="text" name="first_input" disabled>
+<input type="text" name="second_input" disabled>
+<input type="text" name="third_input" disabled>
+
+<!-- After -->
+<input type="text" name="first_input">
+<input type="text" name="second_input">
+<input type="text" name="third_input">
+```
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+**API**
+
+```php
+/**
+ * Enable all inputs.
+ *
+ * @return void
+ * @throws \Exception
+ */
+public function enabled(): void
+```
