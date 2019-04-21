@@ -399,3 +399,42 @@ public function toApi(): FormResource
  */
 public function toApi(): InputResource
 ```
+
+## Add HTML Attributes
+
+Easily add HTML attributes to a model. Both Form and Inputs have access to this method.
+
+```php
+$form = new Form();
+
+$form->fill(['name' => 'Test', 'description' => 'Optional description'])
+        ->withHtmlAttributes(['charset' => 'utf8', 'role' => 'form'])
+        ->method('post')
+        ->action('/post_route')
+        ->save();
+
+$form->add('text', 'new_input')
+        ->withHtmlAttributes(['required' => 'required', 'maxlength' => 10])
+        ->save();
+```
+
+**In HTML**
+
+```html
+<form method="post" action="/post_route" accept-charset="utf8" role="form">
+    <input type="text" name="new_input" maxlength="10" required="required">
+</form>
+```
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+**API**
+
+```php
+/**
+ * Mass assign html attributes to a model.
+ *
+ * @param array $attributes
+ * @return Model
+ */
+public function withHtmlAttributes(array $attributes): Model
+```
