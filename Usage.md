@@ -351,3 +351,23 @@ _You are free to implement the view the way you like. The snippet above is just 
  */
 public function enabled(): void
 ```
+
+## Form Request Validation
+
+Get the rules associated with the form in the array format expected by _Laravel_.
+
+```php
+$form->rules();
+```
+
+**API**
+
+```php
+/**
+ * Return the form inputs rules in a form request format.
+ *
+ * @return array
+ * @throws \Exception
+ */
+public function rules(): array
+```
