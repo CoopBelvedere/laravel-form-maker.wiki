@@ -458,7 +458,9 @@ For the next example, we will start with the form in [Add HTML Attributes](https
 ```php
 $form->removeHtmlAttributes(['role'])->save();
 
-$form->getInput('new_input')->removeHtmlAttributes(['maxlength'])->save();
+$form->getInput('text_test')
+    ->removeHtmlAttributes(['maxlength'])
+    ->save();
 ```
 
 **In HTML**
@@ -480,7 +482,9 @@ Sometimes it's easier to use one function to cover both add and removal of attri
 ```php
 $form->withHtmlAttributes(['role' => null])->save();
 
-$form->getInput('new_input')->withHtmlAttributes(['maxlength' => null])->save();
+$form->getInput('text_test')
+    ->withHtmlAttributes(['maxlength' => null])
+    ->save();
 ```
 
 **API**
