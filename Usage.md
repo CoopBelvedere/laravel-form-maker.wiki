@@ -23,6 +23,7 @@ $form->fill(['name' => $name, 'description' => $description])
 <form method="post" action="/post_route">
 </form>
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -58,6 +59,7 @@ $form->add('text', 'new_input')->save();
 ```html
 <input type="text" name="new_input">
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -97,6 +99,7 @@ $form->add('select', 'new_input')
     <option value="bird" title="Bird">Bird</option>
 </select>
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -143,6 +146,7 @@ $form->addAfter('second_input', 'text', 'new_input')->save();
 <input type="text" name="new_input"> <!-- Inserted here. -->
 <input type="text" name="third_input">
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -182,6 +186,7 @@ $form->addAtRank(2, 'text', 'new_input')->save();
 <input type="text" name="second_input">
 <input type="text" name="third_input">
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -221,6 +226,7 @@ $form->addBefore('second_input', 'text', 'new_input')->save();
 <input type="text" name="second_input">
 <input type="text" name="third_input">
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -303,6 +309,7 @@ $form->disabled();
 <input type="text" name="second_input" disabled>
 <input type="text" name="third_input" disabled>
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -338,6 +345,7 @@ $form->enabled();
 <input type="text" name="second_input">
 <input type="text" name="third_input">
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
@@ -405,7 +413,7 @@ public function toApi(): InputResource
 Easily add HTML attributes to a model. Both Form and Inputs have access to this method.
 
 ```php
-$form = new Form();
+$form = new \Belvedere\FormMaker\Models\Form\Form();
 
 $form->fill(['name' => 'Test', 'description' => 'Optional description'])
         ->withHtmlAttributes(['charset' => 'utf8', 'role' => 'form'])
@@ -425,6 +433,7 @@ $form->add('text', 'new_input')
     <input type="text" name="new_input" maxlength="10" required="required">
 </form>
 ```
+
 _You are free to implement the view the way you like. The snippet above is just an example._
 
 **API**
