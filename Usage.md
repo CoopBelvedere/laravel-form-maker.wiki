@@ -547,7 +547,7 @@ $form->getInput('new_input')
 
 ```php
 /**
- * Mass removal of backend rules from an input.
+ * Mass removal of validation rules from an input.
  *
  * @param array $rules
  * @return Input
