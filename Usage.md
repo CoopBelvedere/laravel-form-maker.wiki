@@ -237,3 +237,47 @@ _You are free to implement the view the way you like. The snippet above is just 
  */
 public function addBefore(string $beforeInputName, string $type, ?string $name = null): Input
 ```
+
+## Get Input
+
+Get the input with the specified _name_ property.
+
+```php
+$form->getInput('new_input');
+```
+
+**API**
+
+```php
+/**
+ * Get the input with the specified name property.
+ *
+ * @param string $name
+ * @return Input|null
+ * @throws \Exception
+ */
+public function getInput(string $name): ?Input
+```
+
+## Get All Inputs
+
+Get all the inputs associated with the parent model sorted by their position in the ranking. You can optionally filter them by their input type.
+
+```php
+$form->inputs(); // all inputs unfiltered 
+
+$form->inputs('text'); // all inputs of type text 
+```
+
+**API**
+
+```php
+/**
+ * Get the model inputs sorted by their position in the ranking.
+ *
+ * @param string $type
+ * @return \Illuminate\Support\Collection
+ * @throws \Exception
+ */
+public function inputs(string $type = ''): Collection
+```
