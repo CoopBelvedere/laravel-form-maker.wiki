@@ -518,3 +518,31 @@ public function withRules(array $rules): Input
 ```
 
 _A complete list of all the validation rules available can be found [here]()._
+
+## Remove Validation Rules
+
+Easily remove validation rules to an input. For the next example, we will start with the input in [Add Validation Rules]().
+
+```php
+$form->getInput('new_input')->removeRules(['max'])->save();
+```
+
+**Alternative approach**
+
+Sometimes it's easier to use one function to cover both add and removal of rules. Don't worry, _Form Maker_ got you covered. Just pass `null` in parameter to the rule you want to remove to achieve the same result.
+
+```php
+$form->getInput('new_input')->withRules(['max' => null])->save();
+```
+
+**API**
+
+```php
+/**
+ * Mass removal of backend rules from an input.
+ *
+ * @param array $rules
+ * @return Input
+ */
+public function removeRules(array $rules): Input
+```
