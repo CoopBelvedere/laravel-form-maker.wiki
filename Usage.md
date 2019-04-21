@@ -505,8 +505,8 @@ Easily add validation rules to an input.
 
 ```php
 $form->add('text', 'new_input')
-        ->withRules(['required' => 'required', 'max' => 10])
-        ->save();
+    ->withRules(['required' => 'required', 'max' => 10])
+    ->save();
 ```
 
 **API**
