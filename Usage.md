@@ -528,7 +528,9 @@ _A complete list of all the validation rules available can be found [here]()._
 Easily remove validation rules to an input. For the next example, we will start with the input in [Add Validation Rules](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-validation-rules).
 
 ```php
-$form->getInput('new_input')->removeRules(['max'])->save();
+$form->getInput('new_input')
+    ->removeRules(['max'])
+    ->save();
 ```
 
 **Alternative approach**
@@ -536,7 +538,9 @@ $form->getInput('new_input')->removeRules(['max'])->save();
 Sometimes it's easier to use one function to cover both add and removal of rules. Don't worry, _Form Maker_ got you covered. Just pass `null` in parameter to the rule you want to remove to achieve the same result.
 
 ```php
-$form->getInput('new_input')->withRules(['max' => null])->save();
+$form->getInput('new_input')
+    ->withRules(['max' => null])
+    ->save();
 ```
 
 **API**
