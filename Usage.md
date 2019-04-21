@@ -317,7 +317,7 @@ _You are free to implement the view the way you like. The snippet above is just 
 public function disabled(): void
 ```
 
-## Enabled All Inputs
+## Enable All Inputs
 
 Enabled all the inputs associated with the parent model.
 
