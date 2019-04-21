@@ -319,7 +319,7 @@ public function disabled(): void
 
 ## Enable All Inputs
 
-Enabled all the inputs associated with the parent model.
+Enable all the inputs associated with the parent model.
 
 ```php
 $form->enabled();
