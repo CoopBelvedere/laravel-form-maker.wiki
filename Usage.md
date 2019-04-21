@@ -371,3 +371,31 @@ $form->rules();
  */
 public function rules(): array
 ```
+
+## API Resources
+
+Easily transform all form and inputs model into JSON.
+
+```php
+$form->toApi(); // Same has FormResource($form)
+
+$input->toApi(); // Same has InputResource($input)
+```
+
+**API**
+
+```php
+/**
+ * Transform the form to JSON.
+ *
+ * @return \Belvedere\FormMaker\Http\Resources\FormResource
+ */
+public function toApi(): FormResource
+
+/**
+ * Transform the input to JSON.
+ *
+ * @return \Belvedere\FormMaker\Http\Resources\InputResource
+ */
+public function toApi(): InputResource
+```
