@@ -454,11 +454,9 @@ Easily remove HTML attributes to a model. Both Form and Inputs have access to th
 For the next example, we will start with the form in [Add HTML Attributes]().
 
 ```php
-
 $form->removeHtmlAttributes(['role'])->save();
 
 $form->getInput('new_input')->removeHtmlAttributes(['maxlength'])->save();
-
 ```
 
 **In HTML**
@@ -475,14 +473,12 @@ _You are free to implement the view the way you like. The snippet above is just 
 
 **Alternative approach**
 
-Sometimes it's easier to use one function to cover both add and removal of attributes. Don't worry, Form Maker got you covered. Just pass null in parameter to the attribute you want to remove to achieve the same result.
+Sometimes it's easier to use one function to cover both add and removal of attributes. Don't worry, _Form Maker_ got you covered. Just pass `null` in parameter to the attribute you want to remove to achieve the same result.
 
 ```php
-
 $form->withHtmlAttributes(['role' => null])->save();
 
 $form->getInput('new_input')->withHtmlAttributes(['maxlength' => null])->save();
-
 ```
 
 **API**
