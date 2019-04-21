@@ -1,5 +1,5 @@
 ## Shortcuts
-[Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) - [Add Select Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-select-input) - [Add Input After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-after) - [Add Input at Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-at-rank) - [Add Input Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-before)
+[Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) - [Add Select Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-select-input) - [Add Input After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-after) - [Add Input at Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-at-rank) - [Add Input Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-before) - [Get Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-input) - [Get All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-all-inputs) - [Disable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#disable-all-inputs) - [Enable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#enable-all-inputs) - [Form Request Validation](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#form-request-validation) - [API Resources](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#api-resources) - [Add HTML Attributes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-html-attributes) - [Remove HTML Attributes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#remove-html-attributes) 
 
 ## Create a Form
 
@@ -451,7 +451,7 @@ public function withHtmlAttributes(array $attributes): Model
 ## Remove HTML Attributes
 
 Easily remove HTML attributes to a model. Both Form and Inputs have access to this method.
-For the next example, we will start with the form in [Add HTML Attributes]().
+For the next example, we will start with the form in [Add HTML Attributes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-html-attributes).
 
 ```php
 $form->removeHtmlAttributes(['role'])->save();
