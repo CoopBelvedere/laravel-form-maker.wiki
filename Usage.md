@@ -494,3 +494,27 @@ $form->getInput('new_input')->withHtmlAttributes(['maxlength' => null])->save();
  */
 public function removeHtmlAttributes(array $attributes): Model
 ```
+
+## Add Validation Rules
+
+Easily add validation rules to an input.
+
+```php
+$form->add('text', 'new_input')
+        ->withRules(['required' => 'required', 'max' => 10])
+        ->save();
+```
+
+**API**
+
+```php
+/**
+ * Mass assign validation rules from an input.
+ *
+ * @param array $rules
+ * @return Input
+ */
+public function withRules(array $rules): Input
+```
+
+_A complete list of all the validation rules available can be found [here]()._
