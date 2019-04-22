@@ -1,5 +1,5 @@
 ## Shortcuts
-[Checkbox]() - 
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Models#checkbox) - []() - 
 
 ## Checkbox
 
@@ -8,6 +8,8 @@
 [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input/checkbox)
 
 ```php
+use Belvedere\FormMaker\Models\Form\Inputs\Checkbox;
+
 $form->add('checkbox', 'new_input')
     ->withHtmlAttributes(['required' => 'required', 'checked' => 'checked'])
     ->save();
@@ -20,6 +22,30 @@ $form->add('checkbox', 'new_input')
 ```
 
 **Available Attributes**
-* [required]()
 * [checked]()
+* [required]()
+
+## Color
+
+> `<input>` elements of type "color" provide a user interface element that lets a user specify a color, either by using a visual color picker interface or by entering the color into a text field in "#rrggbb" hexadecimal format. Only simple colors (with no alpha channel) are allowed. The values are compatible with CSS. 
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input/color)
+
+```php
+use Belvedere\FormMaker\Models\Form\Inputs\Color;
+
+$form->add('color', 'new_input')
+    ->withHtmlAttributes(['required' => 'required', 'autocomplete' => 'on', 'value' => '#e66465'])
+    ->save();
+```
+
+**In HTML**
+
+```html
+<input type="color" name="new_input" value="#e66465" autocomplete="on" required>
+```
+
+**Available Attributes**
+* [autocomplete]()
+* [required]()
 
