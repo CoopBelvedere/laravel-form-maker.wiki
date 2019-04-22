@@ -1,5 +1,5 @@
 ## Shortcuts
-[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Models#checkbox) - []() - 
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Models#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Models#color) - 
 
 ## Checkbox
 
