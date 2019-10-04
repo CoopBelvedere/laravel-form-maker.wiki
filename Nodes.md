@@ -49,3 +49,43 @@ $form->add('color')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Datalist
+
+> `<datalist>` element contains a set of `<option>` elements that represent the values available for other controls.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)
+
+```php
+$datalist = $form->add('datalist')
+    ->withHtmlAttributes(['id' => 'ice-cream-flavors', 'name' => 'ice-cream-choice'])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst();
+
+$datalist->addLabel('Choose a flavor:');
+
+$datalist->addOptions(
+    ['value' => 'Chocolate'],
+    ['value' => 'Coconut'],
+    ['value' => 'Mint'],
+    ['value' => 'Strawberry'],
+    ['value' => 'Vanilla']
+);
+```
+
+**In HTML**
+
+```html
+<label for="random_id_value">Choose a flavor:</label>
+<input list="ice-cream-flavors" id="random_id_value" name="ice-cream-choice" />
+
+<datalist id="ice-cream-flavors">
+    <option value="Chocolate">
+    <option value="Coconut">
+    <option value="Mint">
+    <option value="Strawberry">
+    <option value="Vanilla">
+</datalist>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
