@@ -399,7 +399,9 @@ $form->add('text')
 
 ## Src
 
-Add src attribute.
+> A string specifying the URL of the image file to display to represent the graphical submit button. When the user interacts with the image, the input is handled like any other button input.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/image#src)
 
 ```php
 $form->add('image')
@@ -409,7 +411,10 @@ $form->add('image')
 
 ## Step
 
-Add step attribute.
+> The step attribute is a number that specifies the granularity that the value must adhere to, or the special value any, which is described below. Only values which are equal to the basis for stepping (min if specified, value otherwise, and an appropriate default value if neither of those is provided) are valid.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#step)
+
 
 ```php
 $form->add('number')
@@ -419,7 +424,9 @@ $form->add('number')
 
 ## Target
 
-Add target attribute.
+> A name or keyword indicating where to display the response that is received after submitting the form. In HTML 4, this is the name/keyword for a frame. In HTML5, it is a name/keyword for a browsing context (for example, tab, window, or inline frame).
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
 
 ```php
 $form->fill(['name' => 'test'])
@@ -429,7 +436,9 @@ $form->fill(['name' => 'test'])
 
 ## Title
 
-Add title attribute.
+> The title global attribute contains text representing advisory information related to the element it belongs to.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/title)
 
 ```php
 $form->add('text')
