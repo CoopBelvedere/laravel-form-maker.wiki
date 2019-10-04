@@ -1,5 +1,5 @@
 ## Inputs
-[Checkbox]() - [Color]() - [Datalist]() - [Date]() - [Email]() - [File]() - [Image]() - [Month]() - [Number]() - [Option]() - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist]() - [Date]() - [Email]() - [File]() - [Image]() - [Month]() - [Number]() - [Option]() - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
 
 ## Siblings
 [Label]() - [Paragraph]()
@@ -34,20 +34,18 @@ _You are free to implement the view the way you like. The snippet above is just 
 [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input/color)
 
 ```php
-use Belvedere\FormMaker\Models\Form\Inputs\Color;
-
-$form->add('color', 'new_input')
+$form->add('color')
     ->withHtmlAttributes(['required' => 'required', 'autocomplete' => 'on', 'value' => '#e66465'])
-    ->save();
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Color');
 ```
 
 **In HTML**
 
 ```html
-<input type="color" name="new_input" value="#e66465" autocomplete="on" required>
+<label for="random_id_value">Color</label>
+<input type="color" name="random_name_value" id="random_id_value" value="#e66465" autocomplete="on" required>
 ```
 
-**Available Attributes**
-* [autocomplete]()
-* [required]()
-
+_You are free to implement the view the way you like. The snippet above is just an example._
