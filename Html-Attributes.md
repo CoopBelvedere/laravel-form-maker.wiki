@@ -149,7 +149,9 @@ $form->add('text')
 
 ## Disabled
 
-Add disabled attribute.
+> A Boolean attribute which, if present, indicates that the user should not be able to interact with the input. Disabled inputs are typically rendered with a dimmer color or using some other form of indication that the field is not available for use.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#disabled)
 
 ```php
 $form->add('text')
@@ -159,7 +161,9 @@ $form->add('text')
 
 ## Enctype
 
-Add enctype attribute.
+> Defines the content type of the form date when the method is POST.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
 
 ```php
 $form->fill(['name' => 'Enctype'])
@@ -169,7 +173,9 @@ $form->fill(['name' => 'Enctype'])
 
 ## Form
 
-Add form attribute.
+> Indicates the form that is the owner of the element.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes)
 
 ```php
 $form->add('text')
@@ -179,7 +185,9 @@ $form->add('text')
 
 ## Height
 
-Add height attribute.
+> A number specifying the height, in CSS pixels, at which to draw the image specified by the src attribute.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/image#height)
 
 ```php
 $form->add('image')
