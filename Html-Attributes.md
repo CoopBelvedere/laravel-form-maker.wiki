@@ -209,7 +209,9 @@ $form->add('text')
 
 ## Max
 
-Add max attribute.
+> The maximum value to accept for this input. If the value entered into the element exceeds this, the element fails constraint validation. If the value of the max attribute isn't a number, then the element has no maximum value.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#max)
 
 ```php
 $form->add('number')
@@ -229,7 +231,9 @@ $form->add('text')
 
 ## Min
 
-Add min attribute.
+> The minimum value to accept for this input. If the value of the element is less than this, the element fails constraint validation. If a value is specified for min that isn't a valid number, the input has no minimum value.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#min)
 
 ```php
 $form->add('number')
