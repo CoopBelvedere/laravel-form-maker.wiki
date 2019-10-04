@@ -1,6 +1,6 @@
 ## Installation
 
-Requires php >=7.2.0 and laravel 5.7+
+Requires php >=7.3.0 and laravel 6.0+
 
 ```
 composer require coopbelvedere/laravel-form-maker
@@ -10,152 +10,54 @@ php artisan vendor:publish --provider="Belvedere\FormMaker\FormMakerServiceProvi
 
 This is all there is to do.
 
+## Usage
+
+Create your first form.
+
+```
+$form = new \Belvedere\FormMaker\Models\Form\Form();
+
+$form->fill(['name' => 'test form', 'description' => 'Optional description'])
+    ->method('post')
+    ->action('/post_route')
+    ->withHtmlAttributes(['accept-charset' => ['utf8'], 'role' => 'form', 'id' => 'test'])
+    ->save();
+```
+
+Add a simple text input with a label element to the form.
+
+```
+$form->add('text')
+    ->withHtmlAttributes(['required' => 'required', 'maxlength' => 10])
+    ->withRules(['required' => 'required', 'max' => 10])
+    ->saveAndFirst()
+    ->addLabel('Label');
+```
+
+Return the form in a json format to the client.
+
+```
+return $form->toApi();
+```
+
+A complete overview of the api can be found in the _[usage]()_ section.
+
 ## Contents
 
-- [Usage](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage)
-  - [Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) 
-  - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) 
-  - [Add Select Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-select-input) 
-  - [Add Input After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-after) 
-  - [Add Input at Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-at-rank) 
-  - [Add Input Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input-before) 
-  - [Get Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-input) 
-  - [Get All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-all-inputs) 
-  - [Disable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#disable-all-inputs) 
-  - [Enable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#enable-all-inputs) 
-  - [Form Request Validation](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#form-request-validation) 
-  - [API Resources](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#api-resources) 
-  - [Add HTML Attributes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-html-attributes) 
-  - [Remove HTML Attributes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#remove-html-attributes)
-  - [Add Validation Rules](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-validation-rules) 
-  - [Remove Validation Rules](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#remove-validation-rules)
-
+- [Usage]()
 - [Models]()
-  - [Checkbox]()
-  - [Color]()
-  - [Datalist]()
-  - [Date]()
-  - [Email]()
-  - [File]()
-  - [Form]()
-  - [Image]()
-  - [Month]()
-  - [Number]()
-  - [Option]()
-  - [Password]()
-  - [Radio]()
-  - [Range]()
-  - [Search]()
-  - [Select]()
-  - [Tel]()
-  - [Text]()
-  - [Textarea]()
-  - [Time]()
-  - [Url]()
-  - [Week]()
-
 - [HTML Properties]()
-  - [Autocomplete]()
-  - [Autofocus]()
-  - [Charset]()
-  - [Checked]()
-  - [Class]()
-  - [Data]()
-  - [Disabled]()
-  - [Enctype]()
-  - [Id]()
-  - [Max]()
-  - [Maxlength]()
-  - [Min]()
-  - [Minlength]()
-  - [Multiple]()
-  - [Name]()
-  - [Novalidate]()
-  - [Pattern]()
-  - [Placeholder]()
-  - [Readonly]()
-  - [Required]()
-  - [Role]()
-  - [Size]()
-  - [Spellcheck]()
-  - [Step]()
-  - [Target]()
-  - [Title]()
-  - [Value]()
-
 - [Rules]()
-  - [accepted](https://laravel.com/docs/validation#rule-accepted)
-  - [active_url](https://laravel.com/docs/validation#rule-active-url)
-  - [after:date](https://laravel.com/docs/validation#rule-after)
-  - [after_or_equal:date](https://laravel.com/docs/validation#rule-after-or-equal)
-  - [alpha](https://laravel.com/docs/validation#rule-alpha)
-  - [alpha_dash](https://laravel.com/docs/validation#rule-alpha-dash)
-  - [alpha_num](https://laravel.com/docs/validation#rule-alpha-num)
-  - [array](https://laravel.com/docs/validation#rule-array)
-  - [bail](https://laravel.com/docs/validation#rule-bail)
-  - [before:date](https://laravel.com/docs/validation#rule-before)
-  - [before_or_equal:date](https://laravel.com/docs/validation#rule-before-or-equal)
-  - [between:min,max](https://laravel.com/docs/validation#rule-between)
-  - [boolean](https://laravel.com/docs/validation#rule-boolean)
-  - [confirmed](https://laravel.com/docs/validation#rule-confirmed)
-  - [date](https://laravel.com/docs/validation#rule-date)
-  - [date_equals:date](https://laravel.com/docs/validation#rule-date-equals)
-  - [date_format:format](https://laravel.com/docs/validation#rule-date-format)
-  - [different:field](https://laravel.com/docs/validation#rule-different)
-  - [digits:value](https://laravel.com/docs/validation#rule-digits)
-  - [digits_between:min,max](https://laravel.com/docs/validation#rule-digits-between)
-  - [dimensions](https://laravel.com/docs/validation#rule-dimensions)
-  - [distinct](https://laravel.com/docs/validation#rule-distinct)
-  - [email](https://laravel.com/docs/validation#rule-email)
-  - [exists:table,column](https://laravel.com/docs/validation#rule-exists)
-  - [file](https://laravel.com/docs/validation#rule-file)
-  - [filled](https://laravel.com/docs/validation#rule-filled)
-  - [gt:field](https://laravel.com/docs/validation#rule-gt)
-  - [gte:field](https://laravel.com/docs/validation#rule-gte)
-  - [image](https://laravel.com/docs/validation#rule-image)
-  - [in](https://laravel.com/docs/validation#rule-in)
-  - [in_array:anotherfield.*](https://laravel.com/docs/validation#rule-in-array)
-  - [integer](https://laravel.com/docs/validation#rule-integer)
-  - [ip](https://laravel.com/docs/validation#rule-ip)
-  - [ipv4](https://laravel.com/docs/validation#rule-ip)
-  - [ipv6](https://laravel.com/docs/validation#rule-ip)
-  - [json](https://laravel.com/docs/validation#rule-json)
-  - [lt:field](https://laravel.com/docs/validation#rule-lt)
-  - [lte:field](https://laravel.com/docs/validation#rule-lte)
-  - [max:value](https://laravel.com/docs/validation#rule-max)
-  - [mimetypes:text/plain,...](https://laravel.com/docs/validation#rule-mimetypes)
-  - [mimes:foo,bar,...](https://laravel.com/docs/validation#rule-mimes)
-  - [min](https://laravel.com/docs/validation#rule-min)
-  - [not_in:foo,bar,...](https://laravel.com/docs/validation#rule-not-in)
-  - [nullable](https://laravel.com/docs/validation#rule-nullable)
-  - [numeric](https://laravel.com/docs/validation#rule-numeric)
-  - [present](https://laravel.com/docs/validation#rule-present)
-  - [required](https://laravel.com/docs/validation#rule-required)
-  - [required_if:anotherfield,value,...](https://laravel.com/docs/validation#rule-required-if)
-  - [required_unless:anotherfield,value,...](https://laravel.com/docs/validation#rule-required-unless)
-  - [required_with:foo,bar,...](https://laravel.com/docs/validation#rule-required-with)
-  - [required_with_all:foo,bar,...](https://laravel.com/docs/validation#rule-required-with-all)
-  - [required_without:foo,bar,...](https://laravel.com/docs/validation#rule-required-without)
-  - [required_without_all:foo,bar,...](https://laravel.com/docs/validation#rule-required-without-all)
-  - [same:field](https://laravel.com/docs/validation#rule-same)
-  - [size:value](https://laravel.com/docs/validation#rule-size)
-  - [string](https://laravel.com/docs/validation#rule-string)
-  - [timezone](https://laravel.com/docs/validation#rule-timezone)
-  - [unique:table,column,except,idColumn](https://laravel.com/docs/validation#rule-unique)
-  - [url](https://laravel.com/docs/validation#rule-url)
-
 - [Ranking]()
-  - [add]()
-  - [ahead]()
-  - [down]()
-  - [inRanking]()
-  - [last]()
-  - [move]()
-  - [rank]()
-  - [remove]()
-  - [reverse]()
-  - [shuffle]()
-  - [toggle]()
-  - [toIndex]()
-  - [toRank]()
-  - [up]()
+
+## Updating the core
+
+laravel-form-maker makes heavy usage of laravel [service container](https://laravel.com/docs/6.x/container). You can swap most of the package models with your own implementation of the service granted you respect the corresponding contract.
+
+What this means is, you can easily add your custom validation rules to the rule service provider, add a new html attribute on a certain input type or add a new method in the ranking model.
+
+To do so, you just extends the existing class, apply your modifications, and change the path to your new implementation in the config file.
+
+For more details, visit this page [updating the core]().
+
+Side note, to reduce performance hit, we make use of laravel [deferred providers](https://laravel.com/docs/6.x/providers#deferred-providers) so the providers are not registered on every request but only when needed.
