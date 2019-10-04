@@ -101,7 +101,9 @@ $form->add('file')
 
 ## Checked
 
-Add checked attribute.
+> A Boolean attribute indicating whether or not this checkbox is checked by default (when the page loads). It does not indicate whether this checkbox is currently checked: if the checkbox’s state is changed, this content attribute does not reflect the change. 
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox#checked)
 
 ```php
 $form->add('checkbox')
