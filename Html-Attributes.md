@@ -125,7 +125,9 @@ $form->add('text')
 
 ## Cols
 
-Add cols attribute.
+> The visible width of the text control, in average character widths. If it is specified, it must be a positive integer. If it is not specified, the default value is 20.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea)
 
 ```php
 $form->add('textarea')
@@ -135,7 +137,9 @@ $form->add('textarea')
 
 ## Data
 
-Add data attribute.
+> The data-* global attributes form a class of attributes called custom data attributes, that allow proprietary information to be exchanged between the HTML and its DOM representation by scripts.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/data-*)
 
 ```php
 $form->add('text')
