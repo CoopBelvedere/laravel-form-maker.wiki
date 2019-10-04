@@ -40,7 +40,7 @@ Return the form in a json format to the client.
 return $form->toApi();
 ```
 
-A complete overview of the api can be found in the _[usage]()_ section.
+A complete overview of the api can be found in the _[usage](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage)_ section.
 
 ## Contents
 
