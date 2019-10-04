@@ -448,7 +448,9 @@ $form->add('text')
 
 ## Width
 
-Add width attribute.
+> A number indicating the width at which to draw the image, in CSS pixels.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/image#width)
 
 ```php
 $form->add('image')
