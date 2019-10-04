@@ -158,3 +158,24 @@ $form->add('file')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Image
+
+> `<input>` elements of type image are used to create graphical submit buttons, i.e. submit buttons that take the form of an image rather than text.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/image)
+
+```php
+$form->add('file')
+    ->withHtmlAttributes(['id' => 'image', 'name' => 'image', 'alt' => 'Login', 'src' => '/media/examples/login-button.png'])
+    ->withRules(['required' => 'required'])
+    ->save();
+```
+
+**In HTML**
+
+```html
+<input type="image" id="image" name="image" alt="Login" src="/media/examples/login-button.png">
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
