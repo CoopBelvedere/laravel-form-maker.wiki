@@ -45,3 +45,24 @@ $form->fill(['name' => 'test_accept_charset'])
     ->withHtmlAttributes(['accept-charset' => ['utf8', 'latin']])
     ->save();
 ```
+
+## Alt
+
+Add alt attribute.
+
+```php
+$form->add('image')
+    ->withHtmlAttributes(['alt' => 'alt text'])
+    ->save();
+```
+
+## Autocomplete
+
+Add autocomplete attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['autocomplete' => 'name'])
+    ->save();
+```
+
