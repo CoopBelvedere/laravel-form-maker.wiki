@@ -40,7 +40,10 @@ $form->add('file')
 
 ## Accept-charset
 
-Add accept-charset attribute.
+> A space- or comma-delimited list of character encodings that the server accepts. The browser uses them in the order in which they are listed. The default value, the reserved string "UNKNOWN", indicates the same encoding as that of the document containing the form element.
+In previous versions of HTML, the different character encodings could be delimited by spaces or commas. In HTML5, only spaces are allowed as delimiters.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
 
 ```php
 $form->fill(['name' => 'test_accept_charset'])
@@ -50,7 +53,9 @@ $form->fill(['name' => 'test_accept_charset'])
 
 ## Alt
 
-Add alt attribute.
+> Defines an alternative text description of the image. 
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
 
 ```php
 $form->add('image')
