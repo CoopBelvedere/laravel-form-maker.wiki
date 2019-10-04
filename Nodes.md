@@ -112,3 +112,26 @@ $form->add('date')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Email
+
+> `<input>` elements of type email are used to let the user enter and edit an e-mail address, or, if the multiple attribute is specified, a list of e-mail addresses.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/email)
+
+```php
+$form->add('email')
+    ->withHtmlAttributes(['required' => 'required', 'id' => 'email', 'name' => 'test', 'pattern' => '.+@globex.com', 'size' => 30])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Enter your globex.com email:');
+```
+
+**In HTML**
+
+```html
+<label for="email">Enter your globex.com email:</label>
+<input type="email" id="email" name="test" pattern=".+@globex.com" size="30" required>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
