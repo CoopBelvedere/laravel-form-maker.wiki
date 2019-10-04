@@ -195,3 +195,153 @@ $form->add('text')
     ->withHtmlAttributes(['maxlength' => 100])
     ->save();
 ```
+
+## Min
+
+Add min attribute.
+
+```php
+$form->add('number')
+    ->withHtmlAttributes(['min' => 5])
+    ->save();
+```
+
+## Minlength
+
+Add minlength attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['minlength' => 5])
+    ->save();
+```
+
+## Multiple
+
+Add multiple attribute.
+
+```php
+$form->add('file')
+    ->withHtmlAttributes(['multiple' => 'multiple'])
+    ->save();
+```
+
+## Name
+
+Add name attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['name' => 'new_text_name'])
+    ->save();
+```
+
+## Novalidate
+
+Add novalidate attribute.
+
+```php
+$form->fill(['name' => 'Test'])
+    ->withHtmlAttributes(['novalidate' => 'novalidate'])
+    ->save();
+```
+
+## Pattern
+
+Add pattern attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['pattern' => '[A-Za-z]+'])
+    ->save();
+```
+
+## Placeholder
+
+Add placeholder attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['placeholder' => 'Placeholder message'])
+    ->save();
+```
+
+## Readonly
+
+Add readonly attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['readonly' => 'readonly'])
+    ->save();
+```
+
+## Required
+
+Add required attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['required' => 'required'])
+    ->save();
+```
+
+## Role
+
+Add role attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['role' => 'input'])
+    ->save();
+```
+
+## Rows
+
+Add rows attribute.
+
+```php
+$form->add('textarea')
+    ->withHtmlAttributes(['rows' => 25])
+    ->save();
+```
+
+## Selected
+
+Add selected attribute.
+
+```php
+$form->add('select')
+    ->addOption(['value' => 'option', 'text' => 'Option', 'selected' => 'selected'])
+    ->save();
+```
+
+## Size
+
+Add size attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['size' => 100])
+    ->save();
+```
+
+## Spellcheck
+
+Add spellcheck attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['spellcheck' => true])
+    ->save();
+```
+
+## Src
+
+Add src attribute.
+
+```php
+$form->add('image')
+    ->withHtmlAttributes(['src' => '/media/examples/grapefruit-slice-332-332.jpg'])
+    ->save();
+```
