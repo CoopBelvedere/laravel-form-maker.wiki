@@ -113,7 +113,9 @@ $form->add('checkbox')
 
 ## Class
 
-Add class attribute.
+> `class` global attribute is a space-separated list of the classes of the element. Classes allow CSS and Javascript to select and access specific elements via the class selectors or functions like the DOM method document.getElementsByClassName.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/class)
 
 ```php
 $form->add('text')
