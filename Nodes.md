@@ -202,3 +202,26 @@ $form->add('month')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Number
+
+> `<input>` elements of type number are used to let the user enter a number. They include built-in validation to reject non-numerical entries. The browser may opt to provide stepper arrows to let the user increase and decrease the value using their mouse or by simply tapping with a fingertip.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number)
+
+```php
+$form->add('number')
+    ->withHtmlAttributes(['id' => 'tentacles', 'name' => 'tentacles', 'min' => 10, 'max' => 100])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Number of tentacles (10-100):');
+```
+
+**In HTML**
+
+```html
+<label for="tentacles">Number of tentacles (10-100):</label>
+<input type="number" id="tentacles" name="tentacles" min="10" max="100">
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
