@@ -1,2 +1,27 @@
+## Add Html Attributes
+
+You can add html attributes on all model using the _withHtmlAttributes_ method. It accepts an array of html attributes. However, not all models accept the same attributes. If an attribute is not supported by the model, it won't add it to the model attributes list.
+
+```php
+$form->withHtmlAttributes(['accept-charset' => ['utf8'], 'role' => 'form', 'id' => 'test'])
+    ->save();
+```
+
+## Remove Html Attributes
+
+You can remove html attributes on any model using the _removeHtmlAttributes_ method. It accepts an array of html attributes to be removed.
+
+```php
+$form->removeHtmlAttributes(['accept-charset', 'role', 'id'])
+    ->save();
+```
+
+Alternatively, you can remove an attribute by passing a _null_ value to the _withHtmlAttributes_ method.
+
+```php
+$form->withHtmlAttributes(['accept-charset' => null, 'role' => null, 'id' => null])
+    ->save();
+```
+
 ## List of available attributes
 [accept]() - [accept-charset]() - [alt]() - [autocomplete]() - [autofocus]() - [capture]() - [checked]() - [class]() - [cols]() - [data]() - [disabled]() - [enctype]() - [for]() - [form]() - [height]() - [id]() - [max]() - [maxlength]() - [min]() - [minlength]() - [multiple]() - [name]() - [novalidate]() - [pattern]() - [placeholder]() - [readonly]() - [required]() - [role]() - [rows]() - [selected]() - [size]() - [spellcheck]() - [src]() - [step]() - [target]() - [title]() - [value]() - [width]()
