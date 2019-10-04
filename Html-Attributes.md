@@ -168,7 +168,9 @@ $form->add('image')
 
 ## Id
 
-Add id attribute.
+> `<id>` global attribute defines an identifier (ID) which must be unique in the whole document. Its purpose is to identify the element when linking (using a fragment identifier), scripting, or styling (with CSS).
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id)
 
 ```php
 $form->add('text')
