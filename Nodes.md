@@ -1,5 +1,5 @@
 ## Inputs
-[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#password) - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
 
 ## Siblings
 [Label]() - [Paragraph]()
@@ -245,6 +245,45 @@ $form->add('password')
 ```html
 <label for="pass">Password (8 characters minimum):</label>
 <input type="password" id="pass" name="password" minlength="8" required>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Radio
+
+> `<input>` elements of type radio are generally used in radio groups—collections of radio buttons describing a set of related options. Only one radio button in a given group can be selected at the same time. Radio buttons are typically rendered as small circles, which are filled or highlighted when selected.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio)
+
+```php
+$form->add('radio')
+    ->withHtmlAttributes(['id' => 'huey', 'name' => 'drone', 'value' => 'huey', 'checked' => 'checked'])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Huey');
+
+$form->add('radio')
+    ->withHtmlAttributes(['id' => 'dewey', 'name' => 'drone', 'value' => 'dewey'])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Dewey');
+
+$form->add('radio')
+    ->withHtmlAttributes(['id' => 'louie', 'name' => 'drone', 'value' => 'louie'])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Louie');
+```
+
+**In HTML**
+
+```html
+<input type="radio" id="huey" name="drone" value="huey" checked>
+<label for="huey">Huey</label>
+<input type="radio" id="dewey" name="drone" value="dewey">
+<label for="dewey">Dewey</label>
+<input type="radio" id="louie" name="drone" value="louie">
+<label for="louie">Louie</label>
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
