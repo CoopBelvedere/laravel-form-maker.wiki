@@ -77,7 +77,9 @@ $form->add('text')
 
 ## Autofocus
 
-Add autofocus attribute.
+> A Boolean attribute which, if present, indicates that the input should automatically have focus when the page has finished loading (or when the <dialog> containing the element has been displayed).
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#autofocus)
 
 ```php
 $form->add('text')
