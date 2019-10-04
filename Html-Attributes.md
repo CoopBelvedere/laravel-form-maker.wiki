@@ -66,3 +66,82 @@ $form->add('text')
     ->save();
 ```
 
+## Autofocus
+
+Add autofocus attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['autofocus' => 'autofocus'])
+    ->save();
+```
+
+## Capture
+
+Add capture attribute.
+
+```php
+$form->add('file')
+    ->withHtmlAttributes(['capture' => 'environment'])
+    ->save();
+```
+
+## Checked
+
+Add checked attribute.
+
+```php
+$form->add('checkbox')
+    ->withHtmlAttributes(['checked' => 'checked'])
+    ->save();
+```
+
+## Class
+
+Add class attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['class' => 'test'])
+    ->save();
+```
+
+## Cols
+
+Add cols attribute.
+
+```php
+$form->add('textarea')
+    ->withHtmlAttributes(['cols' => 10])
+    ->save();
+```
+
+## Data
+
+Add data attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['data' => ['data-test', 'test']])
+    ->save();
+```
+
+## Disabled
+
+Add disabled attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['disabled' => 'disabled'])
+    ->save();
+```
+
+## Enctype
+
+Add enctype attribute.
+
+```php
+$form->fill(['name' => 'Enctype'])
+    ->withHtmlAttributes(['enctype' => 'multipart/form-data'])
+    ->save();
+```
