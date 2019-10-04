@@ -1,5 +1,8 @@
-## Shortcuts
-[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Models#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Models#color) - 
+## Inputs
+[Checkbox]() - [Color]() - [Datalist]() - [Date]() - [Email]() - [File]() - [Image]() - [Month]() - [Number]() - [Option]() - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
+
+## Siblings
+[Label]() - [Paragraph]()
 
 ## Checkbox
 
@@ -8,22 +11,21 @@
 [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input/checkbox)
 
 ```php
-use Belvedere\FormMaker\Models\Form\Inputs\Checkbox;
-
-$form->add('checkbox', 'new_input')
+$form->add('checkbox')
     ->withHtmlAttributes(['required' => 'required', 'checked' => 'checked'])
-    ->save();
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Checkbox');
 ```
 
 **In HTML**
 
 ```html
-<input type="checkbox" name="new_input" checked required>
+<label for="random_id_value">Checkbox</label>
+<input type="checkbox" name="random_name_value" id="random_id_value" checked required>
 ```
 
-**Available Attributes**
-* [checked]()
-* [required]()
+_You are free to implement the view the way you like. The snippet above is just an example._
 
 ## Color
 
