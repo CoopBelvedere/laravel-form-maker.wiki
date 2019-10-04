@@ -431,3 +431,25 @@ $form->add('textarea')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Time
+
+> `<input>` elements of type time create input fields designed to let the user easily enter a time (hours and minutes, and optionally seconds).
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/time)
+
+```php
+$form->add('time')
+    ->withHtmlAttributes(['id' => 'appt', 'name' => 'appt', 'min' => '09:00', 'max' => '18:00', 'required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Choose a time for your meeting:');
+```
+
+**In HTML**
+
+```html
+<label for="appt">Choose a time for your meeting:</label>
+<input type="time" id="appt" name="appt" min="09:00" max="18:00" required>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
