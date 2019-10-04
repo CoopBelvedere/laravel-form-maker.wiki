@@ -1,5 +1,5 @@
 ## Inputs
-[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#password) - [Radio](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#radio) - [Range](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#range) - [Search](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#search) - [Select](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#select) - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#password) - [Radio](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#radio) - [Range](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#range) - [Search](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#search) - [Select](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#select) - [Tel](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#tel) - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
 
 ## Siblings
 [Label]() - [Paragraph]()
@@ -380,9 +380,29 @@ $form->add('tel')
 
 ```html
 <label for="phone">Enter your phone number:</label>
-<input type="tel" id="phone" name="phone"
-       pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
-       required>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Text
+
+> `<input>` elements of type text create basic single-line text fields.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text)
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['id' => 'name', 'name' => 'name', 'required' => 'required', 'minlength' => 4, 'maxlength' => 8, 'size' => 10])
+    ->saveAndFirst()
+    ->addLabel('Name (4 to 8 characters):');
+```
+
+**In HTML**
+
+```html
+<label for="name">Name (4 to 8 characters):</label>
+<input type="text" id="name" name="name" required minlength="4" maxlength="8" size="10">
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
