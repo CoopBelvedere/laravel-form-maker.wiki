@@ -257,7 +257,9 @@ $form->add('text')
 
 ## Multiple
 
-Add multiple attribute.
+> When the multiple Boolean attribute is specified, the file input allows the user to select more than one file.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file#multiple)
 
 ```php
 $form->add('file')
@@ -267,7 +269,9 @@ $form->add('file')
 
 ## Name
 
-Add name attribute.
+> A string specifying a name for the input control. This name is submitted along with the control's value when the form data is submitted, as well as with the owning <form> element's elements object.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#name)
 
 ```php
 $form->add('text')
@@ -277,7 +281,9 @@ $form->add('text')
 
 ## Novalidate
 
-Add novalidate attribute.
+> This Boolean attribute indicates that the form is not to be validated when submitted. If this attribute is not specified (and therefore the form is validated), this default setting can be overridden by a formnovalidate attribute on a <button>, <input type="submit"> or <input type="image"> element belonging to the form.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
 
 ```php
 $form->fill(['name' => 'Test'])
