@@ -258,19 +258,16 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('radio')
     ->withHtmlAttributes(['id' => 'huey', 'name' => 'drone', 'value' => 'huey', 'checked' => 'checked'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Huey');
 
 $form->add('radio')
     ->withHtmlAttributes(['id' => 'dewey', 'name' => 'drone', 'value' => 'dewey'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Dewey');
 
 $form->add('radio')
     ->withHtmlAttributes(['id' => 'louie', 'name' => 'drone', 'value' => 'louie'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Louie');
 ```
