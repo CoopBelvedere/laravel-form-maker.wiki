@@ -345,3 +345,43 @@ $form->add('image')
     ->withHtmlAttributes(['src' => '/media/examples/grapefruit-slice-332-332.jpg'])
     ->save();
 ```
+
+## Step
+
+Add step attribute.
+
+```php
+$form->add('number')
+    ->withHtmlAttributes(['step' => 10])
+    ->save();
+```
+
+## Target
+
+Add target attribute.
+
+```php
+$form->fill(['name' => 'test'])
+    ->withHtmlAttributes(['target' => '_blank'])
+    ->save();
+```
+
+## Title
+
+Add title attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['title' => 'text title'])
+    ->save();
+```
+
+## Width
+
+Add width attribute.
+
+```php
+$form->add('image')
+    ->withHtmlAttributes(['width' => 500])
+    ->save();
+```
