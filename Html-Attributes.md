@@ -28,7 +28,9 @@ $form->withHtmlAttributes(['accept-charset' => null, 'role' => null, 'id' => nul
 
 ## Accept
 
-Add accept attribute.
+> A string that defines the file types the file input should accept. This string is a comma-separated list of unique file type specifiers. Because a given file type may be identified in more than one manner, it's useful to provide a thorough set of type specifiers when you need files of a given format.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file#accept)
 
 ```php
 $form->add('file')
