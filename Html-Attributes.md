@@ -317,7 +317,9 @@ $form->add('text')
 
 ## Readonly
 
-Add readonly attribute.
+> A Boolean attribute which, if present, indicates that the user should not be able to edit the value of the input.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#readonly)
 
 ```php
 $form->add('text')
@@ -327,7 +329,9 @@ $form->add('text')
 
 ## Required
 
-Add required attribute.
+> A Boolean attribute which, if present, indicates that the user must specify a value for the input before the owning form can be submitted.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#required)
 
 ```php
 $form->add('text')
