@@ -12,16 +12,24 @@
 
 ```php
 $form->add('checkbox')
-    ->withHtmlAttributes(['required' => 'required', 'checked' => 'checked'])
+    ->withHtmlAttributes(['id' => 'scales', 'name' => 'scales', 'checked' => 'checked'])
     ->saveAndFirst()
-    ->addLabel('Checkbox');
+    ->addLabel('Scales');
+
+$form->add('checkbox')
+    ->withHtmlAttributes(['id' => 'horns', 'name' => 'horns'])
+    ->saveAndFirst()
+    ->addLabel('Horns');
 ```
 
 **In HTML**
 
 ```html
-<label for="random_id_value">Checkbox</label>
-<input type="checkbox" name="random_name_value" id="random_id_value" checked required>
+<input type="checkbox" id="scales" name="scales" checked>
+<label for="scales">Scales</label>
+
+<input type="checkbox" id="horns" name="horns">
+<label for="horns">Horns</label>
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
