@@ -166,7 +166,7 @@ _You are free to implement the view the way you like. The snippet above is just 
 [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/image)
 
 ```php
-$form->add('file')
+$form->add('image')
     ->withHtmlAttributes(['id' => 'image', 'name' => 'image', 'alt' => 'Login', 'src' => '/media/examples/login-button.png'])
     ->withRules(['required' => 'required'])
     ->save();
@@ -176,6 +176,29 @@ $form->add('file')
 
 ```html
 <input type="image" id="image" name="image" alt="Login" src="/media/examples/login-button.png">
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Month
+
+> `<input>` elements of type month create input fields that let the user enter a month and year allowing a month and year to be easily entered. The value is a string whose value is in the format "YYYY-MM", where YYYY is the four-digit year and MM is the month number.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/month)
+
+```php
+$form->add('month')
+    ->withHtmlAttributes(['id' => 'start', 'name' => 'start', 'min' => '2018-03', 'value' => '2018-05'])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Start month:');
+```
+
+**In HTML**
+
+```html
+<label for="start">Start month:</label>
+<input type="month" id="start" name="start" min="2018-03" value="2018-05">
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
