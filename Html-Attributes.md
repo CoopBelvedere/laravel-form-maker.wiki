@@ -221,7 +221,9 @@ $form->add('number')
 
 ## Maxlength
 
-Add maxlength attribute.
+> The maximum number of characters (as UTF-16 code units) the user can enter into the text input. This must be an integer value 0 or higher. If no maxlength is specified, or an invalid value is specified, the text input has no maximum length. This value must also be greater than or equal to the value of minlength.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text#maxlength)
 
 ```php
 $form->add('text')
@@ -243,7 +245,9 @@ $form->add('number')
 
 ## Minlength
 
-Add minlength attribute.
+> The minimum number of characters (as UTF-16 code units) the user can enter into the text input. This must be an non-negative integer value smaller than or equal to the value specified by maxlength. If no minlength is specified, or an invalid value is specified, the text input has no minimum length.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text#minlength)
 
 ```php
 $form->add('text')
@@ -283,7 +287,9 @@ $form->fill(['name' => 'Test'])
 
 ## Pattern
 
-Add pattern attribute.
+> The pattern attribute, when specified, is a regular expression that the input's value must match in order for the value to pass constraint validation. It must be a valid JavaScript regular expression, as used by the RegExp type, and as documented in our guide on regular expressions; the 'u' flag is specified when compiling the regular expression, so that the pattern is treated as a sequence of Unicode code points, instead of as ASCII. No forward slashes should be specified around the pattern text.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text#pattern)
 
 ```php
 $form->add('text')
@@ -293,7 +299,9 @@ $form->add('text')
 
 ## Placeholder
 
-Add placeholder attribute.
+> The placeholder attribute is a string that provides a brief hint to the user as to what kind of information is expected in the field. It should be a word or short phrase that demonstrates the expected type of data, rather than an explanatory message. The text must not include carriage returns or line feeds.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text#placeholder)
 
 ```php
 $form->add('text')
