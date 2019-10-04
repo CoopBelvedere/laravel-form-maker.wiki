@@ -2,7 +2,7 @@
 
 Requires php >=7.3.0 and laravel 6.0+
 
-```
+```php
 composer require coopbelvedere/laravel-form-maker
 
 php artisan vendor:publish --provider="Belvedere\FormMaker\FormMakerServiceProvider"
@@ -14,7 +14,7 @@ This is all there is to do.
 
 Create your first form.
 
-```
+```php
 $form = new \Belvedere\FormMaker\Models\Form\Form();
 
 $form->fill(['name' => 'test form', 'description' => 'Optional description'])
@@ -26,7 +26,7 @@ $form->fill(['name' => 'test form', 'description' => 'Optional description'])
 
 Add a simple text input with a label element to the form.
 
-```
+```php
 $form->add('text')
     ->withHtmlAttributes(['required' => 'required', 'maxlength' => 10])
     ->withRules(['required' => 'required', 'max' => 10])
@@ -36,7 +36,7 @@ $form->add('text')
 
 Return the form in a json format to the client.
 
-```
+```php
 return $form->toApi();
 ```
 
@@ -44,7 +44,7 @@ A complete overview of the api can be found in the _[usage]()_ section.
 
 ## Contents
 
-- [Usage]()
+- [Usage](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage)
 - [Models]()
 - [HTML Properties]()
 - [Rules]()
