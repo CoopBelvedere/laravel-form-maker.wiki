@@ -497,3 +497,24 @@ $form->add('week')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Label
+
+> `<label>` element represents a caption for an item in a user interface.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label)
+
+```php
+$form->add('label')
+    ->withHtmlAttributes(['for' => 'cheese'])
+    ->withText('Do you like cheese?')
+    ->save();
+```
+
+**In HTML**
+
+```html
+<label for="cheese">Do you like cheese?</label>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
