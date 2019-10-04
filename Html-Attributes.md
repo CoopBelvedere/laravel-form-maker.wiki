@@ -65,7 +65,9 @@ $form->add('image')
 
 ## Autocomplete
 
-Add autocomplete attribute.
+> `autocomplete` attribute is available on <input> elements that take a text or numeric value as input, <textarea> elements, <select> elements, and <form> elements. autocomplete lets web developers specify what if any permission the user agent has to provide automated assistance in filling out form field values, as well as guidance to the browser as to the type of information expected in the field. 
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete)
 
 ```php
 $form->add('text')
@@ -175,7 +177,7 @@ $form->add('image')
 
 ## Id
 
-> `<id>` global attribute defines an identifier (ID) which must be unique in the whole document. Its purpose is to identify the element when linking (using a fragment identifier), scripting, or styling (with CSS).
+> `id` global attribute defines an identifier (ID) which must be unique in the whole document. Its purpose is to identify the element when linking (using a fragment identifier), scripting, or styling (with CSS).
 
 [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id)
 
