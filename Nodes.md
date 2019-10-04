@@ -2,7 +2,7 @@
 [Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#password) - [Radio](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#radio) - [Range](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#range) - [Search](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#search) - [Select](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#select) - [Tel](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#tel) - [Text](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#text) - [Textarea](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#textarea) - [Time](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#time) - [Url](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#url) - [Week](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#week)
 
 ## Siblings
-[Label]() - [Paragraph]()
+[Label](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#label) - [Paragraph]()
 
 ## Checkbox
 
@@ -510,6 +510,8 @@ $form->add('label')
     ->withText('Do you like cheese?')
     ->save();
 ```
+
+it's worth noting that most of the times, you will add label has a sibling element to an input. Like you can see with the inputs example above.
 
 **In HTML**
 
