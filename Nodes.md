@@ -1,5 +1,5 @@
 ## Inputs
-[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#password) - [Radio](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#radio) - [Range](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#range) - [Search](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#search) - [Select](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#select) - [Tel](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#tel) - [Text](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#text) - [Textarea](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#textarea) - [Time](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#time) - [Url]() - [Week]()
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#password) - [Radio](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#radio) - [Range](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#range) - [Search](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#search) - [Select](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#select) - [Tel](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#tel) - [Text](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#text) - [Textarea](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#textarea) - [Time](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#time) - [Url](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#url) - [Week]()
 
 ## Siblings
 [Label]() - [Paragraph]()
@@ -472,6 +472,28 @@ $form->add('url')
 ```html
 <label for="url">Enter an https:// URL:</label>
 <input type="url" name="url" id="url" placeholder="https://example.com" pattern="https://.*" size="30" required>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Week
+
+> `<input>` elements of type week create input fields allowing easy entry of a year plus the ISO 8601 week number during that year (i.e., week 1 to 52 or 53).
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/week)
+
+```php
+$form->add('week')
+    ->withHtmlAttributes(['id' => 'camp-week', 'name' => 'week', 'required' => 'required', 'min' => '2018-W18', 'max' => '2018-W26'])
+    ->saveAndFirst()
+    ->addLabel('Choose a week in May or June:');
+```
+
+**In HTML**
+
+```html
+<label for="week">Choose a week in May or June:</label>
+<input type="week" name="week" id="camp-week" min="2018-W18" max="2018-W26" required>
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
