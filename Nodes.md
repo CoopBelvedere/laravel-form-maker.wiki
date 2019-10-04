@@ -1,5 +1,5 @@
 ## Inputs
-[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist]() - [Date]() - [Email]() - [File]() - [Image]() - [Month]() - [Number]() - [Option]() - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date]() - [Email]() - [File]() - [Image]() - [Month]() - [Number]() - [Option]() - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
 
 ## Siblings
 [Label]() - [Paragraph]()
