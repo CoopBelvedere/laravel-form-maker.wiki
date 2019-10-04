@@ -351,7 +351,9 @@ $form->add('text')
 
 ## Rows
 
-Add rows attribute.
+> The number of visible text lines for the control.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea)
 
 ```php
 $form->add('textarea')
@@ -361,7 +363,9 @@ $form->add('textarea')
 
 ## Selected
 
-Add selected attribute.
+> If present, this Boolean attribute indicates that the option is initially selected. If the <option> element is the descendant of a <select> element whose multiple attribute is not set, only one single <option> of this <select> element may have the selected attribute.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/option)
 
 ```php
 $form->add('select')
@@ -371,7 +375,9 @@ $form->add('select')
 
 ## Size
 
-Add size attribute.
+> The size attribute is a numeric value indicating how many characters wide the input field should be. The value must be a number greater than zero, and the default value is 20. Since character widths vary, this may or may not be exact and should not be relied upon to be so; the resulting input may be narrower or wider than the specified number of characters, depending on the characters and the font (font settings in use).
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text#size)
 
 ```php
 $form->add('text')
@@ -381,7 +387,9 @@ $form->add('text')
 
 ## Spellcheck
 
-Add spellcheck attribute.
+> `spellcheck` is a global attribute which is used to indicate whether or not to enable spell checking for an element. It can be used on any editable content.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text#spellcheck)
 
 ```php
 $form->add('text')
