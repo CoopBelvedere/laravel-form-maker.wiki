@@ -89,7 +89,9 @@ $form->add('text')
 
 ## Capture
 
-Add capture attribute.
+> A string that specifies which camera to use for capture of image or video data, if the accept attribute indicates that the input should be of one of those types. A value of user indicates that the user-facing camera and/or microphone should be used. A value of environment specifies that the outward-facing camera and/or microphone should be used. If this attribute is missing, the user agent is free to decide on its own what to do. If the requested facing mode isn't available, the user agent may fall back to its preferred default mode.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file#capture)
 
 ```php
 $form->add('file')
