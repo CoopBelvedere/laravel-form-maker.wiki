@@ -13,7 +13,6 @@
 ```php
 $form->add('checkbox')
     ->withHtmlAttributes(['required' => 'required', 'checked' => 'checked'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Checkbox');
 ```
@@ -36,7 +35,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('color')
     ->withHtmlAttributes(['required' => 'required', 'autocomplete' => 'on', 'value' => '#e66465'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Color');
 ```
@@ -59,7 +57,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $datalist = $form->add('datalist')
     ->withHtmlAttributes(['id' => 'ice-cream-flavors', 'name' => 'ice-cream-choice'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst();
 
 $datalist->addLabel('Choose a flavor:');
@@ -99,7 +96,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('date')
     ->withHtmlAttributes(['id' => 'start', 'name' => 'trip-start', 'value' => '2018-07-22', 'min' => '2018-01-01', 'max' => '2018-12-31'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Start date:');
 ```
@@ -122,7 +118,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('email')
     ->withHtmlAttributes(['required' => 'required', 'id' => 'email', 'name' => 'test', 'pattern' => '.+@globex.com', 'size' => 30])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Enter your globex.com email:');
 ```
@@ -145,7 +140,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('file')
     ->withHtmlAttributes(['id' => 'avatar', 'name' => 'avatar', 'accept' => ['image/png', 'image/jpeg']])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Choose a profile picture:');
 ```
@@ -168,7 +162,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('image')
     ->withHtmlAttributes(['id' => 'image', 'name' => 'image', 'alt' => 'Login', 'src' => '/media/examples/login-button.png'])
-    ->withRules(['required' => 'required'])
     ->save();
 ```
 
@@ -189,7 +182,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('month')
     ->withHtmlAttributes(['id' => 'start', 'name' => 'start', 'min' => '2018-03', 'value' => '2018-05'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Start month:');
 ```
@@ -212,7 +204,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('number')
     ->withHtmlAttributes(['id' => 'tentacles', 'name' => 'tentacles', 'min' => 10, 'max' => 100])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Number of tentacles (10-100):');
 ```
@@ -235,7 +226,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('password')
     ->withHtmlAttributes(['id' => 'pass', 'name' => 'password', 'minlength' => 8, 'required' => 'required'])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Password (8 characters minimum):');
 ```
@@ -296,7 +286,6 @@ _You are free to implement the view the way you like. The snippet above is just 
 ```php
 $form->add('range')
     ->withHtmlAttributes(['id' => 'volume', 'name' => 'volume', 'min' => 0, 'max' => 11])
-    ->withRules(['required' => 'required'])
     ->saveAndFirst()
     ->addLabel('Volume');
 ```
@@ -306,6 +295,28 @@ $form->add('range')
 ```html
 <input type="range" id="start" name="volume" min="0" max="11">
 <label for="volume">Volume</label>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Search
+
+> `<input>` elements of type search are text fields designed for the user to enter search queries into. These are functionally identical to text inputs, but may be styled differently by the user agent. 
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/search)
+
+```php
+$form->add('search')
+    ->withHtmlAttributes(['id' => 'site-search', 'name' => 'q'])
+    ->saveAndFirst()
+    ->addLabel('Search the site:');
+```
+
+**In HTML**
+
+```html
+<label for="site-search">Search the site:</label>
+<input type="search" id="site-search" name="q">
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
