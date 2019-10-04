@@ -145,3 +145,53 @@ $form->fill(['name' => 'Enctype'])
     ->withHtmlAttributes(['enctype' => 'multipart/form-data'])
     ->save();
 ```
+
+## Form
+
+Add form attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['form' => '1'])
+    ->save();
+```
+
+## Height
+
+Add height attribute.
+
+```php
+$form->add('image')
+    ->withHtmlAttributes(['height' => 100])
+    ->save();
+```
+
+## Id
+
+Add id attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['id' => 'id_of_input'])
+    ->save();
+```
+
+## Max
+
+Add max attribute.
+
+```php
+$form->add('number')
+    ->withHtmlAttributes(['max' => 100])
+    ->save();
+```
+
+## Maxlength
+
+Add maxlength attribute.
+
+```php
+$form->add('text')
+    ->withHtmlAttributes(['maxlength' => 100])
+    ->save();
+```
