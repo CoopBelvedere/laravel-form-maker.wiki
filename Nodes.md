@@ -320,3 +320,45 @@ $form->add('search')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Select
+
+> The HTML `<select>` element represents a control that provides a menu of options:
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select)
+
+```php
+$select = $form->add('select')
+    ->withHtmlAttributes(['id' => 'pet-select', 'name' => 'pets'])
+    ->saveAndFirst();
+
+$select->addLabel('Choose a pet:');
+
+$select->addOptions(
+    ['value' => '', 'text' => '--Please choose an option--'],
+    ['value' => 'dog', 'text' => 'Dog'],
+    ['value' => 'cat', 'text' => 'Cat'],
+    ['value' => 'hamster', 'text' => 'Hamster'],
+    ['value' => 'parrot', 'text' => 'Parrot'],
+    ['value' => 'spider', 'text' => 'Spider'],
+    ['value' => 'goldfish', 'text' => 'Goldfish']
+);
+```
+
+**In HTML**
+
+```html
+<label for="pet-select">Choose a pet:</label>
+
+<select name="pets" id="pet-select">
+    <option value="">--Please choose an option--</option>
+    <option value="dog">Dog</option>
+    <option value="cat">Cat</option>
+    <option value="hamster">Hamster</option>
+    <option value="parrot">Parrot</option>
+    <option value="spider">Spider</option>
+    <option value="goldfish">Goldfish</option>
+</select>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
