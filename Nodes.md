@@ -362,3 +362,27 @@ $select->addOptions(
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Tel
+
+> `<input>` elements of type tel are used to let the user enter and edit a telephone number. Unlike <input type="email"> and <input type="url"> , the input value is not automatically validated to a particular format before the form can be submitted, because formats for telephone numbers vary so much around the world.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/tel)
+
+```php
+$form->add('tel')
+    ->withHtmlAttributes(['id' => 'phone', 'name' => 'phone', 'pattern' => '[0-9]{3}-[0-9]{3}-[0-9]{4}', 'required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Enter your phone number:');
+```
+
+**In HTML**
+
+```html
+<label for="phone">Enter your phone number:</label>
+<input type="tel" id="phone" name="phone"
+       pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+       required>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
