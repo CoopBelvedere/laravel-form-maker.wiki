@@ -520,3 +520,23 @@ it's worth noting that most of the times, you will add label has a sibling eleme
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Paragraph
+
+> `<p>` element represents a paragraph. Paragraphs are usually represented in visual media as blocks of text separated from adjacent blocks by blank lines and/or first-line indentation, but HTML paragraphs can be any structural grouping of related content, such as images or form fields.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p)
+
+```php
+$form->add('paragraph')
+    ->withText('Some species live in houses where they hunt insects attracted by artificial light.')
+    ->save();
+```
+
+**In HTML**
+
+```html
+<p>Some species live in houses where they hunt insects attracted by artificial light.</p>
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
