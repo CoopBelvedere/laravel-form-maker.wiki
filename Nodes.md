@@ -1,5 +1,5 @@
 ## Inputs
-[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Option]() - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
+[Checkbox](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#checkbox) - [Color](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#color) - [Datalist](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#datalist) - [Date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#date) - [Email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#email) - [File](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#file) - [Image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#image) - [Month](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#month) - [Number](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes#number) - [Password]() - [Radio]() - [Range]() - [Search]() - [Select]() - [Tel]() - [Text]() - [Textarea]() - [Time]() - [Url]() - [Week]()
 
 ## Siblings
 [Label]() - [Paragraph]()
@@ -222,6 +222,29 @@ $form->add('number')
 ```html
 <label for="tentacles">Number of tentacles (10-100):</label>
 <input type="number" id="tentacles" name="tentacles" min="10" max="100">
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
+
+## Password
+
+> `<input>` elements of type password provide a way for the user to securely enter a password. The element is presented as a one-line plain text editor control in which the text is obscured so that it cannot be read, usually by replacing each character with a symbol such as the asterisk ("*") or a dot ("•"). This character will vary depending on the user agent and OS.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/password)
+
+```php
+$form->add('password')
+    ->withHtmlAttributes(['id' => 'pass', 'name' => 'password', 'minlength' => 8, 'required' => 'required'])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Password (8 characters minimum):');
+```
+
+**In HTML**
+
+```html
+<label for="pass">Password (8 characters minimum):</label>
+<input type="password" id="pass" name="password" minlength="8" required>
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
