@@ -1,0 +1,2 @@
+## List of available attributes
+[accept]() - [accept-charset]() - [alt]() - [autocomplete]() - [autofocus]() - [capture]() - [checked]() - [class]() - [cols]() - [data]() - [disabled]() - [enctype]() - [for]() - [form]() - [height]() - [id]() - [max]() - [maxlength]() - [min]() - [minlength]() - [multiple]() - [name]() - [novalidate]() - [pattern]() - [placeholder]() - [readonly]() - [required]() - [role]() - [rows]() - [selected]() - [size]() - [spellcheck]() - [src]() - [step]() - [target]() - [title]() - [value]() - [width]()
