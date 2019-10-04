@@ -42,16 +42,24 @@ _You are free to implement the view the way you like. The snippet above is just 
 
 ```php
 $form->add('color')
-    ->withHtmlAttributes(['required' => 'required', 'autocomplete' => 'on', 'value' => '#e66465'])
+    ->withHtmlAttributes(['id' => 'head', 'name' => 'head', 'value' => '#e66465'])
     ->saveAndFirst()
-    ->addLabel('Color');
+    ->addLabel('Head');
+
+$form->add('color')
+    ->withHtmlAttributes(['id' => 'body', 'name' => 'body', 'value' => '#f6b73c'])
+    ->saveAndFirst()
+    ->addLabel('Body');
 ```
 
 **In HTML**
 
 ```html
-<label for="random_id_value">Color</label>
-<input type="color" name="random_name_value" id="random_id_value" value="#e66465" autocomplete="on" required>
+<input type="color" id="head" name="head" value="#e66465">
+<label for="head">Head</label>
+
+<input type="color" id="body" name="Body" value="#f6b73c">
+<label for="body">Body</label>
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
