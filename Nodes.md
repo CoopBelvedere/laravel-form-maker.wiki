@@ -135,3 +135,26 @@ $form->add('email')
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## File
+
+> `<input>` elements with type="file" let the user choose one or more files from their device storage. Once chosen, the files can be uploaded to a server using form submission, or manipulated using JavaScript code and the File API.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file)
+
+```php
+$form->add('file')
+    ->withHtmlAttributes(['id' => 'avatar', 'name' => 'avatar', 'accept' => ['image/png', 'image/jpeg']])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Choose a profile picture:');
+```
+
+**In HTML**
+
+```html
+<label for="avatar">Choose a profile picture:</label>
+<input type="file" id="avatar" name="avatar" accept="image/png, image/jpeg">
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
