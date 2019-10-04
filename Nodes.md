@@ -89,3 +89,26 @@ $datalist->addOptions(
 ```
 
 _You are free to implement the view the way you like. The snippet above is just an example._
+
+## Date
+
+> `<input>` elements of type="date" create input fields that let the user enter a date, either with a textbox that validates the input or a special date picker interface.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/date)
+
+```php
+$form->add('date')
+    ->withHtmlAttributes(['id' => 'start', 'name' => 'trip-start', 'value' => '2018-07-22', 'min' => '2018-01-01', 'max' => '2018-12-31'])
+    ->withRules(['required' => 'required'])
+    ->saveAndFirst()
+    ->addLabel('Start date:');
+```
+
+**In HTML**
+
+```html
+<label for="start">Start date:</label>
+<input type="date" id="start" name="trip-start" value="2018-07-22" min="2018-01-01" max="2018-12-31">
+```
+
+_You are free to implement the view the way you like. The snippet above is just an example._
