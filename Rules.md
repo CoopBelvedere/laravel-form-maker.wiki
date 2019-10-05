@@ -1,5 +1,9 @@
 _See the [Form Request Validation](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#form-request-validation) section to understand how to use those rules when validating a form request._
 
+## Introduction
+
+The rules service enable you to easily add [laravel validations](https://laravel.com/docs/6.x/validation) to your forms.
+
 ## Add Rules
 
 With the _withRules_ method, you can easily apply laravel powerful set of validation rules to validate your form's incoming data. All nodes of type inputs can add rules. The method accepts an array of rules.
