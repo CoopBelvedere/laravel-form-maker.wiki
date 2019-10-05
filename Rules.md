@@ -78,3 +78,99 @@ $form->add('date')
     ->withRules(['after_or_equal' => 'tomorrow'])
     ->save();
 ```
+
+## alpha
+
+> The field under validation must be entirely alphabetic characters.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-alpha)
+
+```php
+$form->add('text')
+    ->withRules(['alpha' => 'alpha'])
+    ->save();
+```
+
+## alpha_dash
+
+> The field under validation may have alpha-numeric characters, as well as dashes and underscores.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-alpha-dash)
+
+```php
+$form->add('text')
+    ->withRules(['alpha_dash' => 'alpha_dash'])
+    ->save();
+```
+
+## alpha_num
+
+> The field under validation must be entirely alpha-numeric characters.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-alpha-num)
+
+```php
+$form->add('text')
+    ->withRules(['alpha_num' => 'alpha_num'])
+    ->save();
+```
+
+## alpha_num
+
+> The field under validation must be entirely alpha-numeric characters.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-alpha-num)
+
+```php
+$form->add('text')
+    ->withRules(['alpha_num' => 'alpha_num'])
+    ->save();
+```
+
+## array
+
+> The field under validation must be a PHP array.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-array)
+
+```php
+$form->add('text')
+    ->withRules(['array' => 'array'])
+    ->save();
+```
+
+## bail
+
+> Stop running validation rules after the first validation failure.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-bail)
+
+```php
+$form->add('text')
+    ->withRules(['bail' => 'bail'])
+    ->save();
+```
+
+## before:date
+
+> The field under validation must be a value preceding the given date. The dates will be passed into the PHP strtotime function. In addition, like the after rule, the name of another field under validation may be supplied as the value of date.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-before)
+
+```php
+$form->add('date')
+    ->withRules(['before' => 'today'])
+    ->save();
+```
+
+## before_or_equal:date
+
+> The field under validation must be a value preceding or equal to the given date. The dates will be passed into the PHP strtotime function. In addition, like the after rule, the name of another field under validation may be supplied as the value of date.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-before-or-equal)
+
+```php
+$form->add('date')
+    ->withRules(['before_or_equal' => 'today'])
+    ->save();
+```
