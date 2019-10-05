@@ -174,3 +174,99 @@ $form->add('date')
     ->withRules(['before_or_equal' => 'today'])
     ->save();
 ```
+
+## between:min,max
+
+> The field under validation must have a size between the given min and max. Strings, numerics, arrays, and files are evaluated in the same fashion as the size rule.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-between)
+
+```php
+$form->add('number')
+    ->withRules(['between' => [1, 10]])
+    ->save();
+```
+
+## boolean
+
+> The field under validation must be able to be cast as a boolean. Accepted input are true, false, 1, 0, "1", and "0".
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-boolean)
+
+```php
+$form->add('radio')
+    ->withRules(['boolean' => 'boolean'])
+    ->save();
+```
+
+## confirmed
+
+> The field under validation must have a matching field of foo_confirmation. For example, if the field under validation is password, a matching password_confirmation field must be present in the input.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-confirmed)
+
+```php
+$form->add('password')
+    ->withRules(['confirmed' => 'confirmed'])
+    ->save();
+```
+
+## date
+
+> The field under validation must be a valid, non-relative date according to the strtotime PHP function.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-date)
+
+```php
+$form->add('date')
+    ->withRules(['date' => 'date'])
+    ->save();
+```
+
+## date_equals:date
+
+> The field under validation must be equal to the given date. The dates will be passed into the PHP strtotime function.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-date-equals)
+
+```php
+$form->add('date')
+    ->withRules(['date_equals' => 'today'])
+    ->save();
+```
+
+## date_format:format
+
+> The field under validation must match the given format. You should use either date or date_format when validating a field, not both. This validation rule supports all formats supported by PHP's DateTime class.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-date-format)
+
+```php
+$form->add('date')
+    ->withRules(['date_format' => 'Y/M/d'])
+    ->save();
+```
+
+## different:field
+
+> The field under validation must have a different value than field.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-different)
+
+```php
+$form->add('text')
+    ->withRules(['different' => 'field'])
+    ->save();
+```
+
+## digits:value
+
+> The field under validation must be numeric and must have an exact length of value.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-digits)
+
+```php
+$form->add('number')
+    ->withRules(['digits' => 10])
+    ->save();
+```
