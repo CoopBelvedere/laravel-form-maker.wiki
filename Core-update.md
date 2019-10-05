@@ -115,7 +115,17 @@ class CustomServiceProvider extends ServiceProvider
 ```
 3. Add you provider to your app providers in _config/app.php_
 
-4. There you go! You now have a brand new input type that you can customize to fit your project requirements.
+4. Also add the path to your new class file in the form-maker config file. In this case, we add it to the inputs list. This is useful for filtering if, for example, later you want to get all your form nodes that are inputs.
+```php
+'nodes' => [
+    'inputs' => [
+        'custom' => \App\Form\Custom::class,
+        ...
+    ]
+]
+```
+
+5. There you go! You now have a brand new input type that you can customize to fit your project requirements.
 ```php
 $form->add('custom')
     ->withHtmlAttributes(['required' => 'required'])
