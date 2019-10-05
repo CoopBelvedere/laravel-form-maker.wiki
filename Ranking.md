@@ -2,7 +2,7 @@
 The ranking service is a powerful set of features to help you move nodes around in your form. It preserves the order in which you want your inputs or html elements to appear in your forms.
 
 ## List of available methods
-[add]() - [after]() - [ahead]() - [before]() - [down]() - [inRanking]() - [last]() - [move]() - [rank]() - [remove]() - [reverse]() - [shuffle]() - [sortByRank]() - [toggle]() - [toIndex]() - [toRank]() - [up]()
+[add](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#add) - [after](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#after) - [ahead](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#ahead) - [before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#before) - [down](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#down) - [inRanking](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#inranking) - [last](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#last) - [move](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#move) - [rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#rank) - [remove](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#remove) - [reverse](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#reverse) - [shuffle](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#shuffle) - [sortByRank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#sortbyrank) - [toggle](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#toggle) - [toIndex](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#toindex) - [toRank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#torank) - [up](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#up)
 
 ## add
 Add an node in the rankings.  
@@ -11,7 +11,7 @@ Return the rank of the new node.
 ```php
 @return int
 
-$form->ranking->add($input);
+$form->ranking->add($node);
 ```
 
 ## after
@@ -142,7 +142,7 @@ Return the new index of the node.
 ```php
 @return int
 
-$form->ranking->move($input)->toIndex(1);
+$form->ranking->move($node)->toIndex(1);
 ```
 
 ## toRank
@@ -152,7 +152,7 @@ Return the new rank of the node.
 ```php
 @return int
 
-$form->ranking->move($input)->toRank(1);
+$form->ranking->move($node)->toRank(1);
 ```
 
 ## up
