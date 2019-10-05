@@ -762,3 +762,75 @@ $form->add('text')
     ->withRules(['sometimes' => 'sometimes'])
     ->save();
 ```
+
+## starts_with:foo,bar,...
+
+> The field under validation must start with one of the given values.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-starts-with)
+
+```php
+$form->add('text')
+    ->withRules(['starts_with' => ['foo', 'bar']])
+    ->save();
+```
+
+## string
+
+> The field under validation must be a string. If you would like to allow the field to also be null, you should assign the nullable rule to the field.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-string)
+
+```php
+$form->add('text')
+    ->withRules(['string' => 'string'])
+    ->save();
+```
+
+## timezone
+
+> The field under validation must be a valid timezone identifier according to the timezone_identifiers_list PHP function.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-timezone)
+
+```php
+$form->add('text')
+    ->withRules(['timezone' => 'timezone'])
+    ->save();
+```
+
+## unique:table,column,except,idColumn
+
+> The field under validation must not exist within the given database table.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-unique)
+
+```php
+$form->add('text')
+    ->withRules(['unique' => ['table','column','except','idColumn']])
+    ->save();
+```
+
+## url
+
+> The field under validation must be a valid URL.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-url)
+
+```php
+$form->add('text')
+    ->withRules(['url' => 'url'])
+    ->save();
+```
+
+## uuid
+
+> The field under validation must be a valid RFC 4122 (version 1, 3, 4, or 5) universally unique identifier (UUID).
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-uuid)
+
+```php
+$form->add('text')
+    ->withRules(['uuid' => 'uuid'])
+    ->save();
+```
