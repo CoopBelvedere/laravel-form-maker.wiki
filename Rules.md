@@ -270,3 +270,123 @@ $form->add('number')
     ->withRules(['digits' => 10])
     ->save();
 ```
+
+## digits_between:min,max
+
+> The field under validation must have a length between the given min and max.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-digits-between)
+
+```php
+$form->add('number')
+    ->withRules(['digits_between' => [0, 10]])
+    ->save();
+```
+
+## dimensions
+
+> The file under validation must be an image meeting the dimension constraints as specified by the rule's parameters
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-dimensions)
+
+```php
+$form->add('image')
+    ->withRules(['dimensions' => ['min_width=100', 'min_height=200']])
+    ->save();
+```
+
+## distinct
+
+> When working with arrays, the field under validation must not have any duplicate values.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-distinct)
+
+```php
+$form->add('text')
+    ->withRules(['distinct' => 'distinct'])
+    ->save();
+```
+
+## email
+
+> The field under validation must be formatted as an e-mail address. 
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-email)
+
+```php
+$form->add('email')
+    ->withRules(['email' => 'email'])
+    ->save();
+```
+
+## ends_with:foo,bar,...
+
+> The field under validation must end with one of the given values.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-ends-with)
+
+```php
+$form->add('text')
+    ->withRules(['ends_with' => ['foo', 'bar']])
+    ->save();
+```
+
+## exists:table,column
+
+> The field under validation must exist on a given database table.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-exists)
+
+```php
+$form->add('text')
+    ->withRules(['exists' => ['table', 'column']])
+    ->save();
+```
+
+## file
+
+> The field under validation must be a successfully uploaded file.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-file)
+
+```php
+$form->add('image')
+    ->withRules(['file' => 'file'])
+    ->save();
+```
+
+## filled
+
+> The field under validation must not be empty when it is present.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-filled)
+
+```php
+$form->add('text')
+    ->withRules(['filled' => 'filled'])
+    ->save();
+```
+
+## gt:field
+
+> The field under validation must be greater than the given field. The two fields must be of the same type. Strings, numerics, arrays, and files are evaluated using the same conventions as the size rule.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-gt)
+
+```php
+$form->add('number')
+    ->withRules(['greater_than' => 100])
+    ->save();
+```
+
+## gte:field
+
+> The field under validation must be greater than or equal to the given field. The two fields must be of the same type. Strings, numerics, arrays, and files are evaluated using the same conventions as the size rule.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-gte)
+
+```php
+$form->add('number')
+    ->withRules(['greater_than_or_equal' => 100])
+    ->save();
+```
