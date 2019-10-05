@@ -1,3 +1,7 @@
+## Introduction
+
+The html attributes service give you the ability to easily add a comprehensive list of html5 attributes to your forms and nodes.
+
 ## Add Html Attributes
 
 You can add html attributes on all model using the _withHtmlAttributes_ method. It accepts an array of html attributes. However, not all models accept the same attributes. If an attribute is not supported by the model, it won't add it to the model attributes list.
