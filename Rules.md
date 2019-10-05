@@ -558,3 +558,99 @@ $form->add('file')
     ->withRules(['mimes' => ['jpeg','bmp','png']])
     ->save();
 ```
+
+## min:value
+
+> The field under validation must have a minimum value. Strings, numerics, arrays, and files are evaluated in the same fashion as the size rule.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-min)
+
+```php
+$form->add('number')
+    ->withRules(['min' => 1])
+    ->save();
+```
+
+## not_in:foo,bar,...
+
+> The field under validation must not be included in the given list of values.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-not-in)
+
+```php
+$form->add('text')
+    ->withRules(['not_in' => ['sprinkles', 'cherries']])
+    ->save();
+```
+
+## not_regex:pattern
+
+> The field under validation must not match the given regular expression.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-not-regex)
+
+```php
+$form->add('email')
+    ->withRules(['not_regex' => '/^.+$/i'])
+    ->save();
+```
+
+## nullable
+
+> The field under validation may be null. This is particularly useful when validating primitive such as strings and integers that can contain null values.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-nullable)
+
+```php
+$form->add('text')
+    ->withRules(['nullable' => 'nullable'])
+    ->save();
+```
+
+## numeric
+
+> The field under validation must be numeric.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-numeric)
+
+```php
+$form->add('number')
+    ->withRules(['numeric' => 'numeric'])
+    ->save();
+```
+
+## present
+
+> The field under validation must be present in the input data but can be empty.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-present)
+
+```php
+$form->add('text')
+    ->withRules(['present' => 'present'])
+    ->save();
+```
+
+## regex:pattern
+
+> The field under validation must match the given regular expression.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-regex)
+
+```php
+$form->add('email')
+    ->withRules(['regex' => '/^.+@.+$/i'])
+    ->save();
+```
+
+## required
+
+> The field under validation must be present in the input data and not empty.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-required)
+
+```php
+$form->add('text')
+    ->withRules(['required' => 'required'])
+    ->save();
+```
