@@ -47,7 +47,7 @@ A complete overview of the api can be found in the _[usage](https://github.com/C
 - [Usage](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage)
 - [Nodes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Nodes)
 - [HTML Attributes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Html-Attributes)
-- [Rules]()
+- [Rules](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules)
 - [Ranking]()
 
 ## Updating the core
