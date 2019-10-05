@@ -133,4 +133,4 @@ $form->add('custom')
     ->save();
 ```
 
-One thing to keep in mind, because you need to define an alias, you won't be able to use laravel deferred providers like the default ones does. Therefore, your custom providers loaded from the filesystem on every request.
+One thing to keep in mind, because you need to define an alias, you won't be able to use laravel deferred providers like the defaults does. Therefore, your custom providers will be loaded from the filesystem on every request.
