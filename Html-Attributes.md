@@ -7,12 +7,26 @@ $form->withHtmlAttributes(['accept-charset' => ['utf8'], 'role' => 'form', 'id' 
     ->save();
 ```
 
+This method is also available on nodes model.
+
+```php
+$node->withHtmlAttributes(['id' => 'test', 'class' => 'col-12'])
+    ->save();
+```
+
 ## Remove Html Attributes
 
 You can remove html attributes on any model using the _removeHtmlAttributes_ method. It accepts an array of html attributes to be removed.
 
 ```php
 $form->removeHtmlAttributes(['accept-charset', 'role', 'id'])
+    ->save();
+```
+
+This method is also available on nodes model.
+
+```php
+$node->removeHtmlAttributes(['id', 'class'])
     ->save();
 ```
 
