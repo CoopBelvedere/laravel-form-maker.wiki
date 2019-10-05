@@ -486,3 +486,75 @@ $form->add('text')
     ->withRules(['ipv6' => 'ipv6'])
     ->save();
 ```
+
+## json
+
+> The field under validation must be a valid JSON string.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-json)
+
+```php
+$form->add('text')
+    ->withRules(['json' => 'json'])
+    ->save();
+```
+
+## lt:field
+
+> The field under validation must be less than the given field. The two fields must be of the same type. Strings, numerics, arrays, and files are evaluated using the same conventions as the size rule.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-lt)
+
+```php
+$form->add('number')
+    ->withRules(['less_than' => 'field'])
+    ->save();
+```
+
+## lte:field
+
+> The field under validation must be less than or equal to the given field. The two fields must be of the same type. Strings, numerics, arrays, and files are evaluated using the same conventions as the size rule.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-lte)
+
+```php
+$form->add('number')
+    ->withRules(['less_than_or_equal' => 'field'])
+    ->save();
+```
+
+## max:value
+
+> The field under validation must be less than or equal to a maximum value. Strings, numerics, arrays, and files are evaluated in the same fashion as the size rule.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-max)
+
+```php
+$form->add('number')
+    ->withRules(['max' => 2019])
+    ->save();
+```
+
+## mimetypes:text/plain,...
+
+> The file under validation must match one of the given MIME types
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-mimetypes)
+
+```php
+$form->add('file')
+    ->withRules(['mimetypes' => ['video/avi','video/mpeg','video/quicktime']])
+    ->save();
+```
+
+## mimes:foo,bar,...
+
+> The file under validation must have a MIME type corresponding to one of the listed extensions.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-mimes)
+
+```php
+$form->add('file')
+    ->withRules(['mimes' => ['jpeg','bmp','png']])
+    ->save();
+```
