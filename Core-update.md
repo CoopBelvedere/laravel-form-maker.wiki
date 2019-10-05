@@ -38,7 +38,7 @@ class Checkbox extends Checkboxer
         parent::__construct($attributes);
 
         $this->addAvailableAttributes([
-            'custom-attribute',
+            'pattern',
         ]);
     }
 }
@@ -46,10 +46,10 @@ class Checkbox extends Checkboxer
 
 3. Update the checkbox path to your new implementation in the config file.
 ```php 
-    'nodes' => [
-        'inputs' => [
-            'checkbox' => \App\Form\Checkbox::class,
-            ...
-        ],
+'nodes' => [
+    'inputs' => [
+        'checkbox' => \App\Checkbox::class,
+        ...
     ],
+]
 ```
