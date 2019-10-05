@@ -28,7 +28,7 @@ $input->withHtmlAttributes(['required' => null, 'max' => null])
 
 ## List of available validation rules
 
-[accepted](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#accepted) - [active_url](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#active_url) - [after](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#afterdate) - [after_or_equal](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#after_or_equaldate) - [alpha](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha) - [alpha_dash](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha_dash) - [alpha_num](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha_num) - [bail]() - [before]() - [before_or_equal]() - [between]() - [boolean]() - [confirmed]() - [date]() - [date_equals]() - [date_format]() - [different]() - [digits]() - [digits_between]() - [dimensions]() - [distinct]() - [email]() - [ends_with]() - [exists]() - [file]() - [filled]() - [greater_than]() - [greater_than_or_equal]() - [image]() - [in]() - [in_array]() - [integer]() - [ip]() - [ipv4]() - [ipv6]() - [json]() - [less_than]() - [less_than_or_equal]() - [max]() - [mimetypes]() - [mimes]() - [min]() - [not_in]() - [not_regex]() - [nullable]() - [numeric]() - [present]() - [regex]() - [required]() - [required_if]() - [required_unless]() -  [required_with]() - [required_with_all]() - [required_without]() - [required_without_all]() - [same]() - [size]() - [sometimes]() - [starts_with]() - [string]() - [timezone]() - [unique]() - [url]() - [uuid]()
+[accepted](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#accepted) - [active_url](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#active_url) - [after](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#afterdate) - [after_or_equal](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#after_or_equaldate) - [alpha](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha) - [alpha_dash](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha_dash) - [alpha_num](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha_num) - [array](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#array) - [bail](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#bail) - [before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#beforedate) - [before_or_equal](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#before_or_equaldate) - [between](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#betweenminmax) - [boolean](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#boolean) - [confirmed](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#confirmed) - [date](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#date) - [date_equals](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#date_equalsdate) - [date_format](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#date_formatformat) - [different](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#differentfield) - [digits](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#digitsvalue) - [digits_between](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#digits_betweenminmax) - [dimensions](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#dimensions) - [distinct](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#distinct) - [email](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#email) - [ends_with](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#ends_withfoobar) - [exists](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#existstablecolumn) - [file](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#file) - [filled](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#filled) - [greater_than](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#gtfield) - [greater_than_or_equal](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#gtefield) - [image](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#image) - [in]() - [in_array]() - [integer]() - [ip]() - [ipv4]() - [ipv6]() - [json]() - [less_than]() - [less_than_or_equal]() - [max]() - [mimetypes]() - [mimes]() - [min]() - [not_in]() - [not_regex]() - [nullable]() - [numeric]() - [present]() - [regex]() - [required]() - [required_if]() - [required_unless]() -  [required_with]() - [required_with_all]() - [required_without]() - [required_without_all]() - [same]() - [size]() - [sometimes]() - [starts_with]() - [string]() - [timezone]() - [unique]() - [url]() - [uuid]()
 
  
 ## accepted
@@ -376,18 +376,6 @@ $form->add('number')
 ```php
 $form->add('number')
     ->withRules(['greater_than_or_equal' => 100])
-    ->save();
-```
-
-## image
-
-> The file under validation must be an image (jpeg, png, bmp, gif, svg, or webp)
-
-[Laravel docs](https://laravel.com/docs/6.x/validation#rule-image)
-
-```php
-$form->add('file')
-    ->withRules(['image' => 'image'])
     ->save();
 ```
 
