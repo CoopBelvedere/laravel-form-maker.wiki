@@ -31,3 +31,50 @@ $input->withHtmlAttributes(['required' => null, 'max' => null])
 [accepted]() - [active_url]() - [after]() - [after_or_equal]() - [alpha]() - [alpha_dash]() - [alpha_num]() - [bail]() - [before]() - [before_or_equal]() - [between]() - [boolean]() - [confirmed]() - [date]() - [date_equals]() - [date_format]() - [different]() - [digits]() - [digits_between]() - [dimensions]() - [distinct]() - [email]() - [ends_with]() - [exists]() - [file]() - [filled]() - [greater_than]() - [greater_than_or_equal]() - [image]() - [in]() - [in_array]() - [integer]() - [ip]() - [ipv4]() - [ipv6]() - [json]() - [less_than]() - [less_than_or_equal]() - [max]() - [mimetypes]() - [mimes]() - [min]() - [not_in]() - [not_regex]() - [nullable]() - [numeric]() - [present]() - [regex]() - [required]() - [required_if]() - [required_unless]() -  [required_with]() - [required_with_all]() - [required_without]() - [required_without_all]() - [same]() - [size]() - [sometimes]() - [starts_with]() - [string]() - [timezone]() - [unique]() - [url]() - [uuid]()
 
  
+## accepted
+
+> The field under validation must be yes, on, 1, or true. This is useful for validating "Terms of Service" acceptance.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-accepted)
+
+```php
+$form->add('text')
+    ->withRules(['accepted' => 'accepted'])
+    ->save();
+```
+
+## active_url
+
+> The field under validation must have a valid A or AAAA record according to the dns_get_record PHP function.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-active-url)
+
+```php
+$form->add('url')
+    ->withRules(['active_url' => 'active_url'])
+    ->save();
+```
+
+## after:date
+
+> The field under validation must be a value after a given date. The dates will be passed into the strtotime PHP function
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-after)
+
+```php
+$form->add('date')
+    ->withRules(['after' => 'tomorrow'])
+    ->save();
+```
+
+## after_or_equal:date
+
+> The field under validation must be a value after or equal to the given date.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-after-or-equal)
+
+```php
+$form->add('date')
+    ->withRules(['after_or_equal' => 'tomorrow'])
+    ->save();
+```
