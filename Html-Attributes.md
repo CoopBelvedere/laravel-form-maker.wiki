@@ -353,7 +353,9 @@ $form->add('text')
 
 ## Role
 
-Add role attribute.
+Multiple definitions.
+
+[MDN web docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/Row_Role)
 
 ```php
 $form->add('text')
