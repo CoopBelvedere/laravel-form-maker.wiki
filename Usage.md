@@ -212,6 +212,29 @@ Get the rules associated with the form in the array format expected by _Laravel_
 $rules = $form->rules();
 ```
 
+The returned rules array will have the following format : 
+
+```php
+[
+    'input_name' => 'required|max:10',
+    ...
+]
+```
+
+You can use this method in the FormRequest _rules_ method
+
+```php
+/**
+ * Get the validation rules that apply to the request.
+ *
+ * @return array
+ */
+public function rules()
+{
+    return $this->form->rules();
+}
+```
+
 ## API Resources
 
 Easily transform all form and nodes model into JSON.
