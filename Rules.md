@@ -28,7 +28,7 @@ $input->withHtmlAttributes(['required' => null, 'max' => null])
 
 ## List of available validation rules
 
-[accepted]() - [active_url]() - [after]() - [after_or_equal]() - [alpha]() - [alpha_dash]() - [alpha_num]() - [bail]() - [before]() - [before_or_equal]() - [between]() - [boolean]() - [confirmed]() - [date]() - [date_equals]() - [date_format]() - [different]() - [digits]() - [digits_between]() - [dimensions]() - [distinct]() - [email]() - [ends_with]() - [exists]() - [file]() - [filled]() - [greater_than]() - [greater_than_or_equal]() - [image]() - [in]() - [in_array]() - [integer]() - [ip]() - [ipv4]() - [ipv6]() - [json]() - [less_than]() - [less_than_or_equal]() - [max]() - [mimetypes]() - [mimes]() - [min]() - [not_in]() - [not_regex]() - [nullable]() - [numeric]() - [present]() - [regex]() - [required]() - [required_if]() - [required_unless]() -  [required_with]() - [required_with_all]() - [required_without]() - [required_without_all]() - [same]() - [size]() - [sometimes]() - [starts_with]() - [string]() - [timezone]() - [unique]() - [url]() - [uuid]()
+[accepted](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#accepted) - [active_url](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#active_url) - [after](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#afterdate) - [after_or_equal](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#after_or_equaldate) - [alpha](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha) - [alpha_dash](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha_dash) - [alpha_num](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Rules#alpha_num) - [bail]() - [before]() - [before_or_equal]() - [between]() - [boolean]() - [confirmed]() - [date]() - [date_equals]() - [date_format]() - [different]() - [digits]() - [digits_between]() - [dimensions]() - [distinct]() - [email]() - [ends_with]() - [exists]() - [file]() - [filled]() - [greater_than]() - [greater_than_or_equal]() - [image]() - [in]() - [in_array]() - [integer]() - [ip]() - [ipv4]() - [ipv6]() - [json]() - [less_than]() - [less_than_or_equal]() - [max]() - [mimetypes]() - [mimes]() - [min]() - [not_in]() - [not_regex]() - [nullable]() - [numeric]() - [present]() - [regex]() - [required]() - [required_if]() - [required_unless]() -  [required_with]() - [required_with_all]() - [required_without]() - [required_without_all]() - [same]() - [size]() - [sometimes]() - [starts_with]() - [string]() - [timezone]() - [unique]() - [url]() - [uuid]()
 
  
 ## accepted
@@ -100,18 +100,6 @@ $form->add('text')
 ```php
 $form->add('text')
     ->withRules(['alpha_dash' => 'alpha_dash'])
-    ->save();
-```
-
-## alpha_num
-
-> The field under validation must be entirely alpha-numeric characters.
-
-[Laravel docs](https://laravel.com/docs/6.x/validation#rule-alpha-num)
-
-```php
-$form->add('text')
-    ->withRules(['alpha_num' => 'alpha_num'])
     ->save();
 ```
 
