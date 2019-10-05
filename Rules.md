@@ -27,3 +27,7 @@ $input->withHtmlAttributes(['required' => null, 'max' => null])
 ```
 
 ## List of available validation rules
+
+[accepted]() - [active_url]() - [after]() - [after_or_equal]() - [alpha]() - [alpha_dash]() - [alpha_num]() - [bail]() - [before]() - [before_or_equal]() - [between]() - [boolean]() - [confirmed]() - [date]() - [date_equals]() - [date_format]() - [different]() - [digits]() - [digits_between]() - [dimensions]() - [distinct]() - [email]() - [ends_with]() - [exists]() - [file]() - [filled]() - [greater_than]() - [greater_than_or_equal]() - [image]() - [in]() - [in_array]() - [integer]() - [ip]() - [ipv4]() - [ipv6]() - [json]() - [less_than]() - [less_than_or_equal]() - [max]() - [mimetypes]() - [mimes]() - [min]() - [not_in]() - [not_regex]() - [nullable]() - [numeric]() - [present]() - [regex]() - [required]() - [required_if]() - [required_unless]() -  [required_with]() - [required_with_all]() - [required_without]() - [required_without_all]() - [same]() - [size]() - [sometimes]() - [starts_with]() - [string]() - [timezone]() - [unique]() - [url]() - [uuid]()
+
+ 
