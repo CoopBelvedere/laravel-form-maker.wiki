@@ -9,6 +9,8 @@ Add an node in the rankings.
 Return the rank of the new node.
 
 ```php
+@return int
+
 $form->ranking->add($input);
 ```
 
@@ -16,6 +18,8 @@ $form->ranking->add($input);
 Move the node after another node in the ranking.
 
 ```php
+@return int
+
 $form->ranking->move($node)->after($afterNode);
 ```
 
@@ -23,6 +27,8 @@ $form->ranking->move($node)->after($afterNode);
 Move the node first in the ranking.
 
 ```php
+@return int
+
 $form->ranking->move($node)->ahead();
 ```
 
@@ -30,6 +36,8 @@ $form->ranking->move($node)->ahead();
 Move the node before another node in the ranking.
 
 ```php
+@return int
+
 $form->ranking->move($node)->before($beforeNode);
 ```
 
@@ -38,6 +46,8 @@ Move the node one rank down.
 Return the new rank of the downgraded node.
 
 ```php
+@return int
+
 $form->ranking->move($node)->down();
 ```
 
@@ -45,6 +55,8 @@ $form->ranking->move($node)->down();
 Check that the node is in the ranking.
 
 ```php
+@return bool
+
 $form->ranking->inRanking($node);
 ```
 
@@ -53,6 +65,8 @@ Move the node last in the ranking.
 Return the rank of the last node.
 
 ```php
+@return int
+
 $form->ranking->move($node)->last();
 ```
 
@@ -61,6 +75,8 @@ Set the node id that is to reorder.
 This method has to be called before using those that defines the action to be taken.
 
 ```php
+@return self
+
 $form->ranking->move($node);
 ```
 
@@ -68,6 +84,8 @@ $form->ranking->move($node);
 Return the rank of the node in the ranking.
 
 ```php
+@return int
+
 $form->ranking->rank($node);
 ```
 
@@ -75,6 +93,8 @@ $form->ranking->rank($node);
 Remove a node in the ranking.
 
 ```php
+@return bool
+
 $form->ranking->remove($node);
 ```
 
@@ -82,6 +102,8 @@ $form->ranking->remove($node);
 Reverse the ranks in the ranking.
 
 ```php
+@return void
+
 $form->ranking->reverse();
 ```
 
@@ -89,6 +111,8 @@ $form->ranking->reverse();
 Shuffle the ranks in the ranking.
 
 ```php
+@return void
+
 $form->ranking->shuffle();
 ```
 
@@ -96,6 +120,8 @@ $form->ranking->shuffle();
 Order the list according to the nodes position in the ranking.
 
 ```php
+@return Collection
+
 $form->ranking->sortByRank($nodes);
 ```
 
@@ -104,6 +130,8 @@ Toggle two nodes in the ranking.
 Return the new rank of the first node.
 
 ```php
+@return int
+
 $form->ranking->toggle($firstNode, $secondNode);
 ```
 
@@ -112,6 +140,8 @@ Move the node to a specific index.
 Return the new index of the node.
 
 ```php
+@return int
+
 $form->ranking->move($input)->toIndex(1);
 ```
 
@@ -120,6 +150,8 @@ Move the node to a specific rank.
 Return the new rank of the node.
 
 ```php
+@return int
+
 $form->ranking->move($input)->toRank(1);
 ```
 
@@ -128,5 +160,7 @@ Move the node one rank up.
 Return the rank of the upgraded node.
 
 ```php
+@return int
+
 $form->ranking->move($node)->up();
 ```
