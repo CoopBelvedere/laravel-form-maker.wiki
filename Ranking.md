@@ -84,3 +84,49 @@ Reverse the ranks in the ranking.
 ```php
 $form->ranking->reverse();
 ```
+
+## shuffle
+Shuffle the ranks in the ranking.
+
+```php
+$form->ranking->shuffle();
+```
+
+## sortByRank
+Order the list according to the nodes position in the ranking.
+
+```php
+$form->ranking->sortByRank($nodes);
+```
+
+## toggle
+Toggle two nodes in the ranking.  
+Return the new rank of the first node.
+
+```php
+$form->ranking->toggle($firstNode, $secondNode);
+```
+
+## toIndex
+Move the node to a specific index.  
+Return the new index of the node.
+
+```php
+$form->ranking->move($input)->toIndex(1);
+```
+
+## toRank
+Move the node to a specific rank.  
+Return the new rank of the node.
+
+```php
+$form->ranking->move($input)->toRank(1);
+```
+
+## up
+Move the node one rank up.  
+Return the rank of the upgraded node.
+
+```php
+$form->ranking->move($node)->up();
+```
