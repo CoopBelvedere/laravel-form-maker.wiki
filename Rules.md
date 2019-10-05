@@ -390,3 +390,99 @@ $form->add('number')
     ->withRules(['greater_than_or_equal' => 100])
     ->save();
 ```
+
+## image
+
+> The file under validation must be an image (jpeg, png, bmp, gif, svg, or webp)
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-image)
+
+```php
+$form->add('file')
+    ->withRules(['image' => 'image'])
+    ->save();
+```
+
+## image
+
+> The file under validation must be an image (jpeg, png, bmp, gif, svg, or webp)
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-image)
+
+```php
+$form->add('file')
+    ->withRules(['image' => 'image'])
+    ->save();
+```
+
+## in:foo,bar,...
+
+> The field under validation must be included in the given list of values.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-in)
+
+```php
+$form->add('text')
+    ->withRules(['in' => ['dog', 'cat', 'bird']])
+    ->save();
+```
+
+## in_array:anotherfield.*
+
+> The field under validation must exist in anotherfield's values.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-in-array)
+
+```php
+$form->add('text')
+    ->withRules(['in_array' => ['anotherfield.*']])
+    ->save();
+```
+
+## integer
+
+> The field under validation must be an integer.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-integer)
+
+```php
+$form->add('number')
+    ->withRules(['integer' => 'integer'])
+    ->save();
+```
+
+## ip
+
+> The field under validation must be an IP address.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-ip)
+
+```php
+$form->add('text')
+    ->withRules(['ip' => 'ip'])
+    ->save();
+```
+
+## ipv4
+
+> The field under validation must be an IPv4 address.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-ip)
+
+```php
+$form->add('text')
+    ->withRules(['ipv4' => 'ipv4'])
+    ->save();
+```
+
+## ipv6
+
+> The field under validation must be an IPv6 address.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-ip)
+
+```php
+$form->add('text')
+    ->withRules(['ipv6' => 'ipv6'])
+    ->save();
+```
