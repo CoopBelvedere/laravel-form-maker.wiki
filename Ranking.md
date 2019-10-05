@@ -55,3 +55,32 @@ Return the rank of the last node.
 ```php
 $form->ranking->move($node)->last();
 ```
+
+## move
+Set the node id that is to reorder.  
+This method has to be called before using those that defines the action to be taken.
+
+```php
+$form->ranking->move($node);
+```
+
+## rank
+Return the rank of the node in the ranking.
+
+```php
+$form->ranking->rank($node);
+```
+
+## remove
+Remove a node in the ranking.
+
+```php
+$form->ranking->remove($node);
+```
+
+## reverse
+Reverse the ranks in the ranking.
+
+```php
+$form->ranking->reverse();
+```
