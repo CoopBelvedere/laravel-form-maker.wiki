@@ -654,3 +654,75 @@ $form->add('text')
     ->withRules(['required' => 'required'])
     ->save();
 ```
+
+## required_if:anotherfield,value,...
+
+> The field under validation must be present and not empty if the anotherfield field is equal to any value.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-required-if)
+
+```php
+$form->add('text')
+    ->withRules(['required_if' => ['anotherfield', 'value']])
+    ->save();
+```
+
+## required_unless:anotherfield,value,...
+
+> The field under validation must be present and not empty unless the anotherfield field is equal to any value.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-required-unless)
+
+```php
+$form->add('text')
+    ->withRules(['required_unless' => ['anotherfield', 'value']])
+    ->save();
+```
+
+## required_with:foo,bar,...
+
+> The field under validation must be present and not empty only if any of the other specified fields are present.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-required-with)
+
+```php
+$form->add('text')
+    ->withRules(['required_with' => ['foo', 'bar']])
+    ->save();
+```
+
+## required_with_all:foo,bar,...
+
+> The field under validation must be present and not empty only if all of the other specified fields are present.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-required-with-all)
+
+```php
+$form->add('text')
+    ->withRules(['required_with_all' => ['foo', 'bar']])
+    ->save();
+```
+
+## required_without:foo,bar,...
+
+> The field under validation must be present and not empty only when any of the other specified fields are not present.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-required-without)
+
+```php
+$form->add('text')
+    ->withRules(['required_without' => ['foo', 'bar']])
+    ->save();
+```
+
+## required_without_all:foo,bar,...
+
+> The field under validation must be present and not empty only when all of the other specified fields are not present.
+
+[Laravel docs](https://laravel.com/docs/6.x/validation#rule-required-without-all)
+
+```php
+$form->add('text')
+    ->withRules(['required_without_all' => ['foo', 'bar']])
+    ->save();
+```
