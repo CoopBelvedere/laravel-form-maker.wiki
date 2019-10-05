@@ -1,4 +1,4 @@
-_See the [Form Request Validation](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#form-request-validation) section to understand how to use those rules when validating form request._
+_See the [Form Request Validation](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#form-request-validation) section to understand how to use those rules when validating a form request._
 
 ## Add Rules
 
