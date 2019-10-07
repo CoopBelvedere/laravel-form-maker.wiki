@@ -401,7 +401,9 @@ $form->add('textarea')
 
 ```php
 $form->add('select')
-    ->addOption(['value' => 'option', 'text' => 'Option', 'selected' => 'selected'])
+    ->addOption()
+    ->withHtmlAttributes(['selected' => 'selected'])
+    ->withText(['Option'])
     ->save();
 ```
 
