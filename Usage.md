@@ -28,7 +28,7 @@ _You are free to implement the view the way you like. The snippet above is just 
 Add an input of type _text_ to the form. The input will automatically have a random name and id value assign to it.
 
 ```php
-$form->add('text');
+$form->add('text')->save();
 ```
 
 Unless you specify a name and/or id yourself.
