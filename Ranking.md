@@ -5,7 +5,7 @@ The ranking service is a powerful set of features to help you move nodes around 
 [add](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#add) - [after](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#after) - [ahead](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#ahead) - [before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#before) - [down](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#down) - [inRanking](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#inranking) - [last](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#last) - [move](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#move) - [rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#rank) - [remove](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#remove) - [reverse](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#reverse) - [shuffle](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#shuffle) - [sortByRank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#sortbyrank) - [toggle](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#toggle) - [toIndex](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#toindex) - [toRank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#torank) - [up](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Ranking#up)
 
 ## add
-Add an node in the rankings.  
+Add a node in the rankings.  
 Return the rank of the new node.
 
 ```php
