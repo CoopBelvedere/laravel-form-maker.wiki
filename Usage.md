@@ -152,7 +152,17 @@ Get the option with the specified _key_ property.
 $option = $selectInput->option('id');
 ```
 
-The key attribute can either be an html attribute id or a value.
+The key attribute can either be an html attribute id or value.
+
+## Get Node
+
+Get the node with the specified _key_ property.
+
+```php
+$node = $form->node('id');
+```
+
+The key attribute can either be an html attribute id, name, or value.
 
 ## Get All Nodes
 
