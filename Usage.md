@@ -144,15 +144,15 @@ $label = $input->label;
 
 The label method is an eloquent relationship, so you can use the shortcut accessing the property directly.
 
-## Get Node
+## Get Option
 
-Get the node with the specified _key_ property.
+Get the option with the specified _key_ property.
 
 ```php
-$node = $form->node('new_input');
+$option = $selectInput->option('id');
 ```
 
-The key attribute can either be an html attribute id, a name, or a value.
+The key attribute can either be an html attribute id or a value.
 
 ## Get All Nodes
 
