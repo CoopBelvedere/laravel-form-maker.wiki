@@ -154,6 +154,14 @@ $option = $selectInput->option('id');
 
 The key attribute can either be an html attribute id or value.
 
+## Get all Options
+
+Get the input options sorted by their position in the ranking.
+
+```php
+$options = $input->options();
+```
+
 ## Get Node
 
 Get the node with the specified _key_ property.
