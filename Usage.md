@@ -132,6 +132,18 @@ The key attribute can either be an html attribute id, a name, or a value.
 
 _You are free to implement the view the way you like. The snippet above is just an example._
 
+## Get Label
+
+Get the input label.
+
+```php
+$label = $input->label()->first();
+
+$label = $input->label;
+```
+
+The label method is an eloquent relationship, so you can use the shortcut accessing the property directly.
+
 ## Get Node
 
 Get the node with the specified _key_ property.
