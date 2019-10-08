@@ -1,5 +1,5 @@
 ## Shortcuts
-[Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) - [Add Node After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-node-after) - [Add Node at Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-node-at-rank) - [Add Node Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-node-before) - [Get Label](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-label) - [Get Option](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-option) - [Get All Options]() - [Get Node](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-node) - [Get All Nodes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-all-nodes) - [Disable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#disable-all-inputs) - [Enable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#enable-all-inputs) - [Form Request Validation](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#form-request-validation) - [API Resources](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#api-resources)
+[Create a Form](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#create-a-form) - [Add Input](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-input) - [Add Node After](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-node-after) - [Add Node at Rank](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-node-at-rank) - [Add Node Before](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#add-node-before) - [Get Label](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-label) - [Get Option](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-option) - [Get All Options](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-all-options) - [Get Node](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-node) - [Get All Nodes](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#get-all-nodes) - [Disable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#disable-all-inputs) - [Enable All Inputs](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#enable-all-inputs) - [Form Request Validation](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#form-request-validation) - [API Resources](https://github.com/CoopBelvedere/laravel-form-maker/wiki/Usage#api-resources)
 
 ## Create a Form
 
@@ -154,7 +154,7 @@ $option = $selectInput->option('id');
 
 The key attribute can either be an html attribute id or value.
 
-## Get all Options
+## Get All Options
 
 Get the input options sorted by their position in the ranking.
 
@@ -174,7 +174,8 @@ The key attribute can either be an html attribute id, name, or value.
 
 ## Get All Nodes
 
-Get all the form nodes sorted by their position in the ranking. You can optionally filter them by their input type or even their node type.
+Get all the form nodes sorted by their position in the ranking.  
+You can optionally filter them by their input type or even their node type.
 
 ```php
 $form->nodes(); // all nodes unfiltered 
